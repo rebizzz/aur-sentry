@@ -1,0 +1,1075 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "chimera-tas",
+    "version": "20261129-1",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "138e73708716b927fd162462840b1bfdd189a514",
+    "pkgbuild_sha256": "81fc287cd59c9b2f5596c501a81b9068b28723dcc1ac99f1c79e36798687e021",
+    "install_sha256": "7708fb2d42c7e1875d54e36e33b2a3e73116c6da69e79134564903334a8f7e18"
+  },
+  "analyzed_at": "2026-11-29T17:21:19.816060577+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "PACKAGE_INSTALLATION",
+      "file": "PKGBUILD",
+      "line": 45,
+      "severity": "INFO",
+      "description": "references external .install scriptlet"
+    },
+    {
+      "behavior": "OBFUSCATION",
+      "file": "PKGBUILD",
+      "line": 1,
+      "severity": "HIGH",
+      "description": "Multiple short variable definitions (3 found) - possible command splicing obfuscation"
+    },
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Cloning %s %s repo...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin --mirror https://github.com/ToolAssisted-\"... /home/builder/build/chimera",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/ToolAssisted-\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/ToolAssisted-\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git index-pack --stdin --fix-thin --keep=fetch-pack 1416 on 737a43\"... --check-self-contained-and-conne\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list --objects --stdin --not --all --quiet --alternate-refs",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git -c safe.bareRepository=all -C /home/builder/build/chimera rev-parse --absolute-git-dir",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/chimera/info",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin --mirror https://github.com/ToolAssisted-\"... /home/builder/build/chimera-mini\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git index-pack --stdin --fix-thin --keep=fetch-pack 1437 on 737a43\"... --check-self-contained-and-conne\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git -c safe.bareRepository=all -C /home/builder/build/chimera-mini\"... rev-parse --absolute-git-dir",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/chimera-mini\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin --mirror https://github.com/libsdl-org/SD\"... /home/builder/build/SDL",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/libsdl-org/SD\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/libsdl-org/SD\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git index-pack --stdin --fix-thin --keep=fetch-pack 1458 on 737a43\"... --check-self-contained-and-conne\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git -c safe.bareRepository=all -C /home/builder/build/SDL rev-parse --absolute-git-dir",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/SDL/info",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin --mirror https://github.com/libusb/libusb\"... /home/builder/build/libusb",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/libusb/libusb\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/libusb/libusb\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git index-pack --stdin --fix-thin --keep=fetch-pack 1479 on 737a43\"... --check-self-contained-and-conne\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git -c safe.bareRepository=all -C /home/builder/build/libusb rev-parse --absolute-git-dir",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/libusb/info",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin --mirror https://github.com/lua/lua.git /home/builder/build/lua",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/lua/lua.git",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/lua/lua.git",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git index-pack --stdin --fix-thin --keep=fetch-pack 1500 on 737a43\"... --check-self-contained-and-conne\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git -c safe.bareRepository=all -C /home/builder/build/lua rev-parse --absolute-git-dir",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/lua/info",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin --mirror https://github.com/facebook/zstd\"... /home/builder/build/zstd",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/facebook/zstd\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/facebook/zstd\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git index-pack --stdin --fix-thin --keep=fetch-pack 1521 on 737a43\"... --check-self-contained-and-conne\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git -c safe.bareRepository=all -C /home/builder/build/zstd rev-parse --absolute-git-dir",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/zstd/info",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin --mirror https://github.com/kcat/openal-s\"... /home/builder/build/openal-soft",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/kcat/openal-s\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/kcat/openal-s\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git index-pack --stdin --fix-thin --keep=fetch-pack 1542 on 737a43\"... --check-self-contained-and-conne\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git -c safe.bareRepository=all -C /home/builder/build/openal-soft rev-parse --absolute-git-dir",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/openal-soft/\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin --mirror https://github.com/ericsink/cb.g\"... /home/builder/build/sqlite3-cb",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/ericsink/cb.g\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/ericsink/cb.g\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git index-pack --stdin --fix-thin --keep=fetch-pack 1563 on 737a43\"... --check-self-contained-and-conne\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git -c safe.bareRepository=all -C /home/builder/build/sqlite3-cb rev-parse --absolute-git-dir",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/sqlite3-cb/i\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Found %s",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipped",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/chimera-tas.\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Passed",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Creating working copy of %s %s r\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin -s /home/builder/build/chimera chimera",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/bin/sh -c git-upload-pack '/home/builder/b\"... git-upload-pack '/home/builder/b\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/chimera",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git tag -l --format=%(tag) nightly-2026-11-29",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git checkout --force --no-track -B makepkg nightly-2026-11-29 --",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin -s /home/builder/build/chimera-mini\"... chimera-minibox",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/chimera-mini\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin -s /home/builder/build/SDL SDL",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/SDL",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin -s /home/builder/build/libusb libusb",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/libusb",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin -s /home/builder/build/lua lua",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/lua",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin -s /home/builder/build/zstd zstd",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/zstd",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin -s /home/builder/build/openal-soft openal-soft",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/openal-soft",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin -s /home/builder/build/sqlite3-cb sqlite3-cb",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/sqlite3-cb",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/chimera-\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/chimera-tas.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- chimera-tas.sh",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf chimera-tas.sh -q *",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- chimera-tas.desktop",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf chimera-tas.desktop -q *",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Starting %s()...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git submodule init",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-submodule init",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "basename /usr/lib/git-core/git-submodule",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sed -e s/-/ /",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git --exec-path",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "basename -- /usr/lib/git-core/git-submodule",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext usage: $dashless $USAGE",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "envsubst --variables usage: $dashless $USAGE",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "envsubst usage: $dashless $USAGE",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "uname -s",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git rev-parse --git-dir",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git rev-parse --git-path objects",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git rev-parse --is-inside-work-tree",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git rev-parse --show-prefix",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git rev-parse --show-toplevel",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sed -e s/-/_/g",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git submodule--helper init --",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git config submodule.extern/chimera-common-\"... /home/builder/build/src/chimera-\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git config submodule.extern/SDL3/SDL.url /home/builder/build/src/SDL",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git config submodule.extern/SDL3/libusb.url /home/builder/build/src/libusb",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git config submodule.extern/lua.url /home/builder/build/src/lua",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git config submodule.extern/zstd.url /home/builder/build/src/zstd",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git config submodule.extern/openal-soft.url /home/builder/build/src/openal-s\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git config submodule.extern/sqlite3.url /home/builder/build/src/sqlite3-\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git -c protocol.file.allow=always submodule update",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-submodule update",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git submodule--helper update --",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --path extern/SDL3/SDL --name extern/SDL3/SDL --url /home/builder/build/src/SDL",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --separate-git-dir /home/builder/build/src/chimera/\"... -- /home/builder/build/src/SDL /home/builder/build/src/chimera/\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/src/SDL/.git",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --path extern/SDL3/libusb --name extern/SDL3/libusb --url /home/builder/build/src/libusb",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --separate-git-dir /home/builder/build/src/chimera/\"... -- /home/builder/build/src/libusb /home/builder/build/src/chimera/\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/src/libusb/.\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --path extern/chimera-common-minibox --name extern/chimera-common-minibox --url /home/builder/build/src/chimera-\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --separate-git-dir /home/builder/build/src/chimera/\"... -- /home/builder/build/src/chimera-\"... /home/builder/build/src/chimera/\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/src/chimera-\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --path extern/lua --name extern/lua --url /home/builder/build/src/lua",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --separate-git-dir /home/builder/build/src/chimera/\"... -- /home/builder/build/src/lua /home/builder/build/src/chimera/\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/src/lua/.git",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --path extern/openal-soft --name extern/openal-soft --url /home/builder/build/src/openal-s\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --separate-git-dir /home/builder/build/src/chimera/\"... -- /home/builder/build/src/openal-s\"... /home/builder/build/src/chimera/\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/src/openal-s\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --path extern/sqlite3 --name extern/sqlite3 --url /home/builder/build/src/sqlite3-\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --separate-git-dir /home/builder/build/src/chimera/\"... -- /home/builder/build/src/sqlite3-\"... /home/builder/build/src/chimera/\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/src/sqlite3-\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --path extern/zstd --name extern/zstd --url /home/builder/build/src/zstd",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --separate-git-dir /home/builder/build/src/chimera/\"... -- /home/builder/build/src/zstd /home/builder/build/src/chimera/\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/src/zstd/.gi\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 f00dc919ca35b9756316e86c4777392d\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f f00dc919ca35b9756316e86c4777392d\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 15a7ebb4d426c5ce196684347d2b7caf\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 15a7ebb4d426c5ce196684347d2b7caf\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 3a483f31a58fd7389327b6001a055d03\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 3a483f31a58fd7389327b6001a055d03\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 6e22fedb74cf0c9b6656e9fce8b7331d\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 6e22fedb74cf0c9b6656e9fce8b7331d\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 dc7d7054a5b4f3bec1dc23a42fd616a0\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f dc7d7054a5b4f3bec1dc23a42fd616a0\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 cd2922b8867e4360f0976601414bd24a\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f cd2922b8867e4360f0976601414bd24a\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 f8745da6ff1ad1e7bab384bd1f9d7424\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f f8745da6ff1ad1e7bab384bd1f9d7424\"...",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Sources are ready.",
+        "parent": null,
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "140.82.114.3",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-11-29T17:21:19.712798252+00:00",
+        "phase": "build"
+      }
+    ],
+    "filesystem": []
+  },
+  "package_analysis": {
+    "available": false,
+    "file_count": 0,
+    "elf_object_count": 0,
+    "elf_objects": [],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "UNSUPPORTED",
+  "external_intelligence": [
+    {
+      "source": "osv.dev",
+      "summary": "Downloads Resources over HTTP in cmake (GHSA-4j59-hfw6-6w7h)",
+      "url": "https://osv.dev/vulnerability/GHSA-4j59-hfw6-6w7h"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Patchelf out-of-bounds read (GHSA-5pcj-3m26-w633)",
+      "url": "https://osv.dev/vulnerability/GHSA-5pcj-3m26-w633"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Code injection in npm git (GHSA-9gqr-xp86-f87h)",
+      "url": "https://osv.dev/vulnerability/GHSA-9gqr-xp86-f87h"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Patchelf v0.9 was discovered to contain an out-of-bounds read via the function modifyRPath at src/patchelf.cc. (PYSEC-2022-43144)",
+      "url": "https://osv.dev/vulnerability/PYSEC-2022-43144"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "libusb before version 1.0.30 contains a NULL pointer dereference vulnerability that allows attackers to crash applications by supplying a malformed USB configuration descriptor where an interface claims bNumEndpoints greater than zero but is followed by a class-specific descriptor whose bLength exce (PYSEC-2026-3978)",
+      "url": "https://osv.dev/vulnerability/PYSEC-2026-3978"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "libusb before version 1.0.30 contains a one-byte out-of-bounds read vulnerability in parse_iad_array() in descriptor.c that allows attackers to trigger a denial of service by supplying a malformed USB descriptor whose bLength equals size minus one, causing the bounds check to use the original buffer (PYSEC-2026-3979)",
+      "url": "https://osv.dev/vulnerability/PYSEC-2026-3979"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "libusb is unmaintained; use rusb instead (RUSTSEC-2016-0004)",
+      "url": "https://osv.dev/vulnerability/RUSTSEC-2016-0004"
+    }
+  ],
+  "verdict": "SUSPICIOUS",
+  "evidence_hash": "13755cd43faff1ec5f174bb933749b07cc2a81cd5d6030cc2e68d62845ec392a",
+  "signature": null
+}
