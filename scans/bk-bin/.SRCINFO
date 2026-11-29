@@ -1,0 +1,17 @@
+pkgbase = bk-bin
+	pkgdesc = Double-entry accounting on the command line — SQLCipher-encrypted, multi-tenant
+	pkgver = 0.44.0
+	pkgrel = 1
+	url = https://github.com/Govcraft/beankeeper
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	provides = bk
+	conflicts = bk
+	source_x86_64 = https://github.com/Govcraft/beankeeper/releases/download/beankeeper-cli-v0.44.0/bk-0.44.0-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = ca667934c26bb76a9fba1174cfd5f42f3af7a7a349569076eb7af5dfb2378c7a
+	source_aarch64 = https://github.com/Govcraft/beankeeper/releases/download/beankeeper-cli-v0.44.0/bk-0.44.0-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 6df8b28c2de3153e1fe3f3751aa373c768f5b6d6287bdf132ba71e690a80c0c4
+
+pkgname = bk-bin
