@@ -1,0 +1,19 @@
+pkgbase = agent-lsp-bin
+	pkgdesc = MCP server that orchestrates language servers for AI agents
+	pkgver = 0.24.7
+	pkgrel = 1
+	url = https://github.com/blackwell-systems/agent-lsp
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = agent-lsp
+	conflicts = agent-lsp
+	options = !debug
+	source = agent-lsp-bin-0.24.7-LICENSE::https://raw.githubusercontent.com/blackwell-systems/agent-lsp/v0.24.7/LICENSE
+	sha256sums = a0a5e156f85c30d7b1dbf2427dc376b2bc84052d5aa3e95e6d6b0e7f42cf379a
+	source_x86_64 = agent-lsp-bin-0.24.7-x86_64.tar.gz::https://github.com/blackwell-systems/agent-lsp/releases/download/v0.24.7/agent-lsp_linux_amd64.tar.gz
+	sha256sums_x86_64 = d2164c8b45fd52dbc61e05aaf636ee4f4caab6c35fcc6e4a964fb28974efeb55
+	source_aarch64 = agent-lsp-bin-0.24.7-aarch64.tar.gz::https://github.com/blackwell-systems/agent-lsp/releases/download/v0.24.7/agent-lsp_linux_arm64.tar.gz
+	sha256sums_aarch64 = 6bbbfb07b0fc3acc46006e4206d2ea7814c495d6c485830b9cf36c27955480e2
+
+pkgname = agent-lsp-bin
