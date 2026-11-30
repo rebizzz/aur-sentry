@@ -1,0 +1,566 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "burpsuite-pro",
+    "version": "2026.11.3-1",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "22bf3b64ada57f5836c8e157306d179c6054acd3",
+    "pkgbuild_sha256": "0cb9bf759aa94ec80cf7eb884641ebaa60a13cf8dad25d5e87d911856f1b9a33",
+    "install_sha256": null
+  },
+  "analyzed_at": "2026-11-30T12:11:01.902419622+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Downloading %s...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o burpsuite-pro-2026.11.3-orig.jar\"... https://portswigger.net/burp/rel\"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/burpsuite-pr\"... /home/builder/build/burpsuite-pr\"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Found %s",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/burpsuite-pr\"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Passed",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/icon16.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/icon24.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/icon32.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/icon48.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/icon128.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/icon256.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/icon512.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/icon.svg",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/burpsuit\"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/burpsuite-pr\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- burpsuite-pro",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf burpsuite-pro -q *",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- burpsuite-pro.desktop",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf burpsuite-pro.desktop -q *",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/icon16.p\"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/icon16.png /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- icon16.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf icon16.png -q *",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/icon24.p\"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/icon24.png /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- icon24.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf icon24.png -q *",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/icon32.p\"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/icon32.png /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- icon32.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf icon32.png -q *",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/icon48.p\"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/icon48.png /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- icon48.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf icon48.png -q *",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/icon128.\"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/icon128.png /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- icon128.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf icon128.png -q *",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/icon256.\"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/icon256.png /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- icon256.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf icon256.png -q *",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/icon512.\"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/icon512.png /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- icon512.png",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf icon512.png -q *",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/icon.svg",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/icon.svg /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- icon.svg",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf icon.svg -q *",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Starting %s()...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "cp /home/builder/build/src/burpsuit\"... /home/builder/build/src/burpsuit\"...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext A failure occurred in %s().",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext ERROR:",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Aborting...",
+        "parent": null,
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "18.64.183.106",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-11-30T12:11:01.893018631+00:00",
+        "phase": "build"
+      }
+    ],
+    "filesystem": []
+  },
+  "package_analysis": {
+    "available": false,
+    "file_count": 0,
+    "elf_object_count": 0,
+    "elf_objects": [],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "UNSUPPORTED",
+  "external_intelligence": [
+    {
+      "source": "osv.dev",
+      "summary": "zip: AES Entry HMAC Authentication Bypass on Premature EOF (GHSA-8hxf-qr8p-62x4)",
+      "url": "https://osv.dev/vulnerability/GHSA-8hxf-qr8p-62x4"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "zip Incorrectly Canonicalizes Paths during Archive Extraction Leading to Arbitrary File Write (GHSA-94vh-gphv-8pm8)",
+      "url": "https://osv.dev/vulnerability/GHSA-94vh-gphv-8pm8"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "zip: legacy Shrink/Reduce/Implode decoder: denial of service from attacker-controlled ZIP64 uncompressed size (GHSA-9hj8-73fh-9963)",
+      "url": "https://osv.dev/vulnerability/GHSA-9hj8-73fh-9963"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "zip: Arbitrary file write outside the extraction directory, because ZipArchive::extract validates symlink targets lexically.  (GHSA-hjqx-j4rw-g7xv)",
+      "url": "https://osv.dev/vulnerability/GHSA-hjqx-j4rw-g7xv"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "zip: Critical Parser Differential & Security Control Bypass via Dual-Header Inconsistencies (Zip Cloaking) Leading to Arbitrary File Overwrite & RCE (GHSA-m665-v7pm-7grj)",
+      "url": "https://osv.dev/vulnerability/GHSA-m665-v7pm-7grj"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "zip: Unbounded Symlink-Target Handling Can Abort Or Exhaust Memory During Extraction (GHSA-q7v9-x93c-xqv3)",
+      "url": "https://osv.dev/vulnerability/GHSA-q7v9-x93c-xqv3"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Incorrect path canonicalization during Archive Extraction Leading to Arbitrary File Write (RUSTSEC-2025-0168)",
+      "url": "https://osv.dev/vulnerability/RUSTSEC-2025-0168"
+    },
+    {
+      "source": "osv.dev",
+      "summary": " Insecure Preservation of SUID/SGID Bits during ZIP Extraction Leading to Potential Privilege Escalation (RUSTSEC-2026-0367)",
+      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0367"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "zip: `ZipArchive::extract` creates symbolic links whose attacker-controlled targets are outside the destination directory (RUSTSEC-2026-0368)",
+      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0368"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "ZipStreamReader::extract() and ZipArchive::extract() apply Unix permissions through symlinks without confining the target (RUSTSEC-2026-0369)",
+      "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0369"
+    }
+  ],
+  "verdict": "SUSPICIOUS",
+  "evidence_hash": "eaa97debbdf4c20aa1afc3279ec645adb0cba1e1aefe0a2b3a59cbc7e26d6286",
+  "signature": null
+}
