@@ -1,0 +1,452 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "18xx-maker-bin",
+    "version": "1.0.0_beta.148-1",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "42c80432f0f6e872a098927edcd71606fcecac63",
+    "pkgbuild_sha256": "775b3e37d24a1b49c3132caac4034ffa2c813cf4088a7b4159dd066750cf321e",
+    "install_sha256": null
+  },
+  "analyzed_at": "2026-12-01T02:47:42.255669287+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "OBFUSCATION",
+      "file": "PKGBUILD",
+      "line": 1,
+      "severity": "HIGH",
+      "description": "Multiple short variable definitions (4 found) - possible command splicing obfuscation"
+    },
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Downloading %s...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o 18xx-maker-1.0.0_beta.148-x86_64\"... https://github.com/18xx-maker/18\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/18xx-maker-1\"... /home/builder/build/18xx-maker-1\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o LICENSE-1.0.0_beta.148.part https://raw.githubusercontent.co\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/LICENSE-1.0.\"... /home/builder/build/LICENSE-1.0.\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Found %s",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/18xx-maker-1\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Passed",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/LICENSE-1.0.\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/18xx-maker.j\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/18xx-maker.s\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/18xx-mak\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/18xx-maker-1\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- 18xx-maker-1.0.0_beta.148-x86_64\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf 18xx-maker-1.0.0_beta.148-x86_64\"... -q *",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/LICENSE-\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/LICENSE-1.0.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- LICENSE-1.0.0_beta.148",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf LICENSE-1.0.0_beta.148 -q *",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/18xx-maker.j\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- 18xx-maker.js",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf 18xx-maker.js -q *",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/18xx-maker.s\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- 18xx-maker.sh",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf 18xx-maker.sh -q *",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Starting %s()...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sed -i -e \\n\\t\\ts/@electronversion@/44/g\\n\\t\\ts/\"... /home/builder/build/src/18xx-mak\"... /home/builder/build/src/18xx-mak\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod +x /home/builder/build/src/18xx-mak\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -rf /home/builder/build/src/squashfs\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/home/builder/build/src/18xx-mak\"... --appimage-extract",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -oP Electron/\\\\K[0-9",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "head -1",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -nr",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "cut -d  -f2-",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "find /home/builder/build/src -type f -name resources.pak ! -path */node_modules/* -printf %h\\\\n",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "find /home/builder/build/src/squashfs\"... -maxdepth 1 -type f -executable -printf %s %p\\\\n",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "strings /home/builder/build/src/squashfs\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sed -i s/AppRun --no-sandbox/18xx-maker\"... /home/builder/build/src/squashfs\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "find /home/builder/build/src/squashfs\"... -type d -exec chmod 755 {} +",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod 755 /home/builder/build/src/squashfs\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "find /home/builder/build/src/squashfs\"... -mindepth 1 -type d ( -name *darwin* -o -name *android* -o -name *bsd* -o -name *musl* -o -name *loong* -o -name *riscv* -o -name win32* -o -name *ia32* -o -name ...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "find /home/builder/build/src/squashfs\"... -mindepth 1 -type f ( -name *darwin*.node -o -name *android*.node -o -name win32*.node -o -name *ia32*.node -o -name *arm*.node ) -prune -exec rm -rf {} +",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Sources are ready.",
+        "parent": null,
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "140.82.112.4",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "185.199.110.133",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "185.199.109.133",
+        "port": 443,
+        "protocol": "declared-source",
+        "timestamp": "2026-12-01T02:47:42.246873490+00:00",
+        "phase": "build"
+      }
+    ],
+    "filesystem": []
+  },
+  "package_analysis": {
+    "available": false,
+    "file_count": 0,
+    "elf_object_count": 0,
+    "elf_objects": [],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "UNSUPPORTED",
+  "external_intelligence": [],
+  "verdict": "SUSPICIOUS",
+  "evidence_hash": "62d9be8149f29e405e1ca9c6a474383233d8d2ce37e1ec6e761639fd8a819433",
+  "signature": null
+}
