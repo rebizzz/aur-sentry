@@ -1,0 +1,396 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "anycubicslicernext-bin",
+    "version": "2.0.0.7-1",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "c92bfae9ebf6b72af19340330b744c83402adb44",
+    "pkgbuild_sha256": "86035bdb724c6d722dc96c2654bff6938427dec4408c722f301d92ffd83b9775",
+    "install_sha256": null
+  },
+  "analyzed_at": "2026-12-01T02:49:09.143031574+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Downloading %s...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o AnycubicSlicerNext_linux-v2.0.0.\"... https://cdn-universe-slicer.anyc\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/AnycubicSlic\"... /home/builder/build/AnycubicSlic\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o libicu74_74.2-1ubuntu3.1_amd64.d\"... https://archive.ubuntu.com/ubunt\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/libicu74_74.\"... /home/builder/build/libicu74_74.\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o libselinux1_3.5-2ubuntu2.1_amd64\"... https://archive.ubuntu.com/ubunt\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/libselinux1_\"... /home/builder/build/libselinux1_\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Found %s",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/AnycubicSlic\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Passed",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/libicu74_74.\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/libselinux1_\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/acnext-workb\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/acnext-login\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/Anycubic\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/AnycubicSlic\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/libicu74\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/libicu74_74.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/libselin\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/libselinux1_\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/acnext-w\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/acnext-workb\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/acnext-l\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/acnext-login\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Starting %s()...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir AnycubicSlicerNext",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "basename https://cdn-universe-slicer.anyc\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ar x ../AnycubicSlicerNext_linux-v2.0\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -xf data.tar.gz",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir libicu74",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ar x ../libicu74_74.2-1ubuntu3.1_amd6\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -xf data.tar.zst",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir libselinux1",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ar x ../libselinux1_3.5-2ubuntu2.1_am\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Sources are ready.",
+        "parent": null,
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "3.162.163.7",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "172.66.152.176",
+        "port": 443,
+        "protocol": "declared-source",
+        "timestamp": "2026-12-01T02:49:09.131243640+00:00",
+        "phase": "build"
+      }
+    ],
+    "filesystem": []
+  },
+  "package_analysis": {
+    "available": false,
+    "file_count": 0,
+    "elf_object_count": 0,
+    "elf_objects": [],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "UNSUPPORTED",
+  "external_intelligence": [
+    {
+      "source": "osv.dev",
+      "summary": "Malicious code in libbsd (npm) (MAL-2025-25227)",
+      "url": "https://osv.dev/vulnerability/MAL-2025-25227"
+    }
+  ],
+  "verdict": "SUSPICIOUS",
+  "evidence_hash": "698b387ab2e2844eb9108dfdacf8dadc86c8ae5257bdde23b51a6c9311009dee",
+  "signature": null
+}
