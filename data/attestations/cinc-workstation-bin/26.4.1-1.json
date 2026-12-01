@@ -1,0 +1,1641 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "cinc-workstation-bin",
+    "version": "26.4.1-1",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "ffa1d619664c5683a68a2fcecc14a0c133d0ecd3",
+    "pkgbuild_sha256": "70eccf5e957f472502675fde27adf48483df9717390270831ef43157d5283ee0",
+    "install_sha256": null
+  },
+  "analyzed_at": "2026-12-01T03:00:25.324292137+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    },
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during install"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Downloading %s...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o cinc-workstation_26.4.1-1_amd64.\"... http://downloads.cinc.sh/files/s\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/cinc-worksta\"... /home/builder/build/cinc-worksta\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/cinc-worksta\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Passed",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/cinc-wor\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/cinc-worksta\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- cinc-workstation_26.4.1-1_amd64.\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf cinc-workstation_26.4.1-1_amd64.\"... -q *",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting %s with %s",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -xf cinc-workstation_26.4.1-1_amd64.\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Sources are ready.",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... pacman -U --noconfirm /pkg/cinc-workstation-bin-26.4.1\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "env GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... pacman -U --noconfirm /pkg/cinc-workstation-bin-26.4.1\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "pacman -U --noconfirm /pkg/cinc-workstation-bin-26.4.1\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "/usr/sbin/gpgconf --list-dirs",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "/usr/sbin/gpgconf --list-components",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "/usr/bin/gpg --version",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "/usr/bin/gpgsm --version",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "/usr/sbin/gpgconf --version",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "gpg --batch --lc-messages=C.UTF-8 --lc-ctype=C.UTF-8 --status-fd 8 --logger-fd 12 --homedir=/etc/pacman.d/gnupg/ --no-tty --charset=utf8 --enable-progress-filter --exit-on-status-write-error --with-colons --list-keys -- 6D42BDD116E0068F",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "gpg --enable-special-filenames --batch --lc-messages=C.UTF-8 --lc-ctype=C.UTF-8 --status-fd 9 --logger-fd 11 --homedir=/etc/pacman.d/gnupg/ --no-tty --charset=utf8 --enable-progress-filter --exit-on-status-write-error --verify -- -&12 -&14",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "gpg --batch --lc-messages=C.UTF-8 --lc-ctype=C.UTF-8 --status-fd 9 --logger-fd 13 --homedir=/etc/pacman.d/gnupg/ --no-tty --charset=utf8 --enable-progress-filter --exit-on-status-write-error --with-colons --list-keys -- 0429897DE5F3BDAC537A30696D42BDD1\"...",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "ldconfig",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "/usr/share/libalpm/scripts/syste\"... update",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "touch -c /usr",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced pacman -R --noconfirm cinc-workstation-bin",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "pacman -R --noconfirm cinc-workstation-bin",
+        "parent": null,
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "64.50.233.100",
+        "port": 80,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-01T03:00:25.085856838+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      },
+      {
+        "destination": "151.101.3.52",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-01T03:00:25.156436282+00:00",
+        "phase": "install"
+      }
+    ],
+    "filesystem": []
+  },
+  "package_analysis": {
+    "available": true,
+    "file_count": 29277,
+    "elf_object_count": 213,
+    "elf_objects": [
+      {
+        "path": "opt/cinc-workstation/bin/cinc",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": false
+      },
+      {
+        "path": "opt/cinc-workstation/bin/bio",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": false,
+        "pie": false
+      },
+      {
+        "path": "opt/cinc-workstation/bin/cinc-analyze",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": false
+      },
+      {
+        "path": "opt/cinc-workstation/bin/cinc-ng",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": false
+      },
+      {
+        "path": "opt/cinc-workstation/gitbin/git-shell",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/gitbin/git",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/gitbin/scalar",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/toe",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/tabs",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/stunnel",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/infocmp",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/pcregrep",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/xmlwf",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/pcretest",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/tic",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/openssl",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/bsdunzip",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/curl",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/tput",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/clear",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/ruby",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/bin/tset",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/libexec/git-core/git-remote-http",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/libexec/git-core/git-daemon",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/libexec/git-core/git-http-backend",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/libexec/git-core/git-http-push",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/libexec/git-core/git-sh-i18n--envsubst",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/libexec/git-core/git-http-fetch",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/libexec/git-core/git-imap-send",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/libexec/git-core/git-shell",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/libexec/git-core/git",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/libexec/git-core/scalar",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libxslt.so.1.1.45",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libcrypto.so.3",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libruby.so.3.4.13",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libncursesw.so.6.6",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libtinfow.so.6.6",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libssl.so.3",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/stunnel/libstunnel.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libpcre.so.1.2.13",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libpanelw.so.6.6",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libpsx.so.2.78",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libexslt.so.0.8.25",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libformw.so.6.6",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libnghttp2.so.14.30.0",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libmenuw.so.6.6",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/liblzma.so.5.8.4",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/engines-3/afalg.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/engines-3/loader_attic.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/engines-3/padlock.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/engines-3/capi.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libedit.so.0.0.78",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ossl-modules/fips.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ossl-modules/legacy.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libarchive.so.13.8.11",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libcap.so.2.78",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libcurl.so.4.8.0",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libpcreposix.so.0.0.7",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libffi.so.8.5.1",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libxml2.so.16.1.4",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/ruby-shadow-2.5.0/lib/shadow.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/yajl-ruby-1.4.3/lib/yajl/yajl.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/stringio-3.2.0/lib/stringio.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/io-console-0.9.5/lib/io/console.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/erb-6.0.7/lib/erb/escape.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/ed25519-1.4.0/lib/ed25519_ref10.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/prism-2.1.0-x86_64-linux-gnu/lib/prism/3.3/prism.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/prism-2.1.0-x86_64-linux-gnu/lib/prism/3.4/prism.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/prism-2.1.0-x86_64-linux-gnu/lib/prism/4.0/prism.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/unf_ext-0.0.9.1/lib/unf_ext.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/ffi-1.17.0/lib/ffi_c.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/json-2.21.2/lib/json/ext/generator.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/json-2.21.2/lib/json/ext/parser.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/nokogiri-1.19.7-x86_64-linux-gnu/lib/nokogiri/3.3/nokogiri.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/nokogiri-1.19.7-x86_64-linux-gnu/lib/nokogiri/3.4/nokogiri.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/nokogiri-1.19.7-x86_64-linux-gnu/lib/nokogiri/3.2/nokogiri.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/nokogiri-1.19.7-x86_64-linux-gnu/lib/nokogiri/4.0/nokogiri.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/date-3.6.0/lib/date_core.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/libyajl2-2.1.0/lib/libyajl2/vendored-libyajl2/lib/libyajl.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/rbs-4.2.0/lib/rbs_extension.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/bigdecimal-3.3.1/lib/bigdecimal.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/openssl-3.3.3/lib/openssl.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/cap2-0.2.2/lib/cap2.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/syslog-0.4.0/lib/syslog_ext.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/byebug-13.0.0/lib/byebug/byebug.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/ffi-yajl-2.7.11/lib/ffi_yajl/ext/dlopen.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/ffi-yajl-2.7.11/lib/ffi_yajl/ext/parser.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/ffi-yajl-2.7.11/lib/ffi_yajl/ext/encoder.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/debug_inspector-1.2.0/lib/debug_inspector.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/gems/bcrypt_pbkdf-1.2.0.beta1/lib/bcrypt_pbkdf_ext.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/ruby-shadow-2.5.0/shadow.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/yajl-ruby-1.4.3/yajl/yajl.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/stringio-3.2.0/stringio.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/debug-1.11.0/debug/debug.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/io-console-0.9.5/io/console.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/erb-6.0.7/erb/escape.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/racc-1.8.1/racc/cparse.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/nkf-0.2.0/nkf.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/ed25519-1.4.0/ed25519_ref10.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/bigdecimal-3.1.8/bigdecimal.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/unf_ext-0.0.9.1/unf_ext.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/syslog-0.2.0/syslog_ext.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/ffi-1.17.0/ffi_c.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/json-2.21.2/json/ext/generator.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/json-2.21.2/json/ext/parser.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/date-3.6.0/date_core.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/rbs-4.2.0/rbs_extension.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/bigdecimal-3.3.1/bigdecimal.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/openssl-3.3.3/openssl.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/cap2-0.2.2/cap2.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/syslog-0.4.0/syslog_ext.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/byebug-13.0.0/byebug/byebug.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/ffi-yajl-2.7.11/ffi_yajl/ext/dlopen.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/ffi-yajl-2.7.11/ffi_yajl/ext/parser.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/ffi-yajl-2.7.11/ffi_yajl/ext/encoder.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/debug_inspector-1.2.0/debug_inspector.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/bcrypt_pbkdf-1.2.0.beta1/bcrypt_pbkdf_ext.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/gems/3.4.0/extensions/x86_64-linux/3.4.0/rbs-3.8.0/rbs_extension.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/strscan.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/pty.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/socket.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/erb/escape.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/json/ext/generator.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/json/ext/parser.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/digest/sha2.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/digest/md5.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/digest/sha1.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/digest/bubblebabble.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/digest/rmd160.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/rbconfig/sizeof.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/openssl.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/ripper.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/zlib.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/stringio.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/digest.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/monitor.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/io/console.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/io/nonblock.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/io/wait.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/objspace.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/continuation.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/pathname.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_16.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_6.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_15.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/cesu_8.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/single_byte.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/cesu_8.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/emoji_iso2022_kddi.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/emoji.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/gb18030.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/emoji_sjis_kddi.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/korean.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/utf_16_32.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/japanese.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/gbk.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/escape.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/chinese.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/japanese_sjis.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/ebcdic.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/transdb.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/emoji_sjis_docomo.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/iso2022.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/utf8_mac.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/big5.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/japanese_euc.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/trans/emoji_sjis_softbank.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_10.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/gb18030.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/euc_tw.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_13.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_3.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/windows_1250.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/utf_32le.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/euc_kr.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/windows_1252.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/encdb.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/koi8_r.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_11.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_5.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/windows_31j.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/gbk.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/windows_1251.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/windows_1253.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/koi8_u.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/euc_jp.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/utf_16le.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/shift_jis.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/cp949.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_1.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_2.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_9.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_4.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/gb2312.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/big5.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/emacs_mule.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_7.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/utf_32be.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/windows_1257.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_14.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/iso_8859_8.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/windows_1254.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/enc/utf_16be.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/psych.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/fiddle.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/coverage.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/fcntl.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/date_core.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/cgi/escape.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/ruby/3.4.0/x86_64-linux/etc.so",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libexpat.so.1.13.1",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libyaml-0.so.2.0.9",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "opt/cinc-workstation/embedded/lib/libz.so.1.4",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      }
+    ],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "DIVERGED",
+  "external_intelligence": [],
+  "verdict": "SUSPICIOUS",
+  "evidence_hash": "6289d28279463347b85db159422a087f0143e8cd6dc4b8c07bced6593ba3d65b",
+  "signature": null
+}
