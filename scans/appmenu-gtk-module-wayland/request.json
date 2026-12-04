@@ -1,0 +1,8 @@
+{
+  "package": "appmenu-gtk-module-wayland",
+  "aur_commit": "dfc5a941ceeffc799f86f938a87fd40e6fa88936",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-11-30T12:04:02Z"
+}
