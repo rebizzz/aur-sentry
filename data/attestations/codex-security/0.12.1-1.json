@@ -1,0 +1,406 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "codex-security",
+    "version": "0.12.1-1",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "d428bbc74f501cfd90f7475d58c6a9338184beac",
+    "pkgbuild_sha256": "b8631446b11d2b458e27c88ea71fc56c2f9f690b2a1645d106587a74a3d347d7",
+    "install_sha256": null
+  },
+  "analyzed_at": "2026-12-04T11:24:00.549010828+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "DYNAMIC_DOWNLOAD",
+      "file": "PKGBUILD",
+      "line": 31,
+      "severity": "LOW",
+      "description": "unlocked npm/bun/yarn install during build (unpinned dependency risk)"
+    },
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Downloading %s...",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o codex-security-0.12.1.tar.gz.par\"... https://github.com/openai/codex-\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/codex-securi\"... /home/builder/build/codex-securi\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o codex-security-0.12.1.tgz.part https://registry.npmjs.org/@open\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/codex-securi\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Passed",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/codex-se\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/codex-securi\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- codex-security-0.12.1.tar.gz",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting %s with %s",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -xf codex-security-0.12.1.tar.gz",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- codex-security-0.12.1.tgz",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -xf codex-security-0.12.1.tgz",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Sources are ready.",
+        "parent": null,
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "20.29.134.23",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "20.29.134.24",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "104.16.10.34",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "104.16.2.34",
+        "port": 443,
+        "protocol": "declared-source",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "104.16.5.34",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "104.16.6.34",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "104.16.7.34",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "104.16.8.34",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "104.16.11.34",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "104.16.4.34",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "104.16.9.34",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "104.16.1.34",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "104.16.0.34",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "104.16.3.34",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T11:24:00.533719598+00:00",
+        "phase": "build"
+      }
+    ],
+    "filesystem": []
+  },
+  "package_analysis": {
+    "available": false,
+    "file_count": 0,
+    "elf_object_count": 0,
+    "elf_objects": [],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "UNSUPPORTED",
+  "external_intelligence": [
+    {
+      "source": "osv.dev",
+      "summary": "pnpm vulnerable to Command Injection via environment variable substitution (GHSA-2phv-j68v-wwqx)",
+      "url": "https://osv.dev/vulnerability/GHSA-2phv-j68v-wwqx"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm: pacquet trust-lockfile install can create dependency symlinks outside the project (GHSA-2rx9-3g3h-c2jv)",
+      "url": "https://osv.dev/vulnerability/GHSA-2rx9-3g3h-c2jv"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm v10+ Bypass \"Dependency lifecycle scripts execution disabled by default\" (GHSA-379q-355j-w6rj)",
+      "url": "https://osv.dev/vulnerability/GHSA-379q-355j-w6rj"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm: Repository config can expand victim environment secrets into registry requests before scripts run (GHSA-3qhv-2rgh-x77r)",
+      "url": "https://osv.dev/vulnerability/GHSA-3qhv-2rgh-x77r"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "npm Vulnerable to Global node_modules Binary Overwrite (GHSA-4328-8hgf-7wjr)",
+      "url": "https://osv.dev/vulnerability/GHSA-4328-8hgf-7wjr"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm: Reserved bin name deletes PNPM_HOME during global remove (GHSA-4gxm-v5v7-fqc4)",
+      "url": "https://osv.dev/vulnerability/GHSA-4gxm-v5v7-fqc4"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm: Unsafe default behavior breaks integrity check (GHSA-54hh-g5mx-jqcp)",
+      "url": "https://osv.dev/vulnerability/GHSA-54hh-g5mx-jqcp"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm incorrectly parses tar archives relative to specification (GHSA-5r98-f33j-g8h7)",
+      "url": "https://osv.dev/vulnerability/GHSA-5r98-f33j-g8h7"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm: Manifest identity spoof satisfies allowBuilds and runs attacker lifecycle (GHSA-5wx6-mg75-v57r)",
+      "url": "https://osv.dev/vulnerability/GHSA-5wx6-mg75-v57r"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm: Binary ZIP extraction allows arbitrary file write via path traversal (Zip Slip) (GHSA-6pfh-p556-v868)",
+      "url": "https://osv.dev/vulnerability/GHSA-6pfh-p556-v868"
+    }
+  ],
+  "verdict": "SUSPICIOUS",
+  "evidence_hash": "8fbea2166e082d3e21ac240d1c82e4dfdbc8f179b7f5d58281e388127d021eae",
+  "signature": null
+}
