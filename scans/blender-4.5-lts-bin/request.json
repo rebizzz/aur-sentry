@@ -1,0 +1,8 @@
+{
+  "package": "blender-4.5-lts-bin",
+  "aur_commit": "ca2b51da0f959d31eb6a5e9d0926d95bd9436b8f",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-11-30T12:06:30Z"
+}
