@@ -1,0 +1,403 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "bindery",
+    "version": "1.54.1-1",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "a820ad062252f1139e15093824bf66a56f39deb3",
+    "pkgbuild_sha256": "6cf877782a4bd7043ea7123fdb98d558c42714723ef6058ba560abf73597fd86",
+    "install_sha256": null
+  },
+  "analyzed_at": "2026-12-04T21:18:12.979285169+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "CREDENTIAL_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "CRITICAL",
+      "description": "canary secret accessed during build: bindery-1.54.1/web/src/settings/AuthSettings.envSecret.test.tsx"
+    },
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Downloading %s...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o bindery-1.54.1.tar.gz.part https://github.com/vavallee/bind\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/bindery-1.54\"... /home/builder/build/bindery-1.54\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Found %s",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "b2sum /home/builder/build/bindery-1.54\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Passed",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "b2sum /home/builder/build/bindery.serv\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "b2sum /home/builder/build/bindery.sysu\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "b2sum /home/builder/build/bindery.tmpf\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/bindery-\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/bindery-1.54\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- bindery-1.54.1.tar.gz",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting %s with %s",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -xf bindery-1.54.1.tar.gz",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/bindery.\"...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/bindery.serv\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- bindery.service",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf bindery.service -q *",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/bindery.sysu\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- bindery.sysusers",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf bindery.sysusers -q *",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/bindery.tmpf\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- bindery.tmpfiles",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf bindery.tmpfiles -q *",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Starting %s()...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext A failure occurred in %s().",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext ERROR:",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Aborting...",
+        "parent": null,
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "140.82.114.3",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "140.82.113.9",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      }
+    ],
+    "filesystem": [
+      {
+        "path": "bindery-1.54.1/web/src/settings/AuthSettings.envSecret.test.tsx",
+        "operation": "canary_access",
+        "timestamp": "2026-12-04T21:18:12.964318575+00:00",
+        "phase": "build"
+      }
+    ]
+  },
+  "package_analysis": {
+    "available": false,
+    "file_count": 0,
+    "elf_object_count": 0,
+    "elf_objects": [],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "UNSUPPORTED",
+  "external_intelligence": [
+    {
+      "source": "osv.dev",
+      "summary": "npm Vulnerable to Global node_modules Binary Overwrite (GHSA-4328-8hgf-7wjr)",
+      "url": "https://osv.dev/vulnerability/GHSA-4328-8hgf-7wjr"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "npm CLI exposing sensitive information through logs (GHSA-93f3-23rq-pjfp)",
+      "url": "https://osv.dev/vulnerability/GHSA-93f3-23rq-pjfp"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Packing does not respect root-level ignore files in workspaces (GHSA-hj9c-8jmm-8c52)",
+      "url": "https://osv.dev/vulnerability/GHSA-hj9c-8jmm-8c52"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "npm Token Leak in npm (GHSA-m5h6-hr3q-22h5)",
+      "url": "https://osv.dev/vulnerability/GHSA-m5h6-hr3q-22h5"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Arbitrary File Write in npm (GHSA-m6cx-g6qm-p2cx)",
+      "url": "https://osv.dev/vulnerability/GHSA-m6cx-g6qm-p2cx"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Incorrect Permission Assignment for Critical Resource in NPM (GHSA-ph34-pc88-72gc)",
+      "url": "https://osv.dev/vulnerability/GHSA-ph34-pc88-72gc"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Local Privilege Escalation in npm (GHSA-v3jv-wrf4-5845)",
+      "url": "https://osv.dev/vulnerability/GHSA-v3jv-wrf4-5845"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "npm symlink reference outside of node_modules (GHSA-x8qc-rrcw-4r46)",
+      "url": "https://osv.dev/vulnerability/GHSA-x8qc-rrcw-4r46"
+    }
+  ],
+  "verdict": "MALICIOUS",
+  "evidence_hash": "e27e1dcf4907804b98f28ad80bf32f2c3d54297a89688316b542cd14b4f3321e",
+  "signature": null
+}
