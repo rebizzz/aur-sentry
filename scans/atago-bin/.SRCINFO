@@ -1,0 +1,19 @@
+pkgbase = atago-bin
+	pkgdesc = End-to-end test runner for CLI tools
+	pkgver = 0.29.1
+	pkgrel = 1
+	url = https://github.com/nao1215/atago
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	provides = atago
+	conflicts = atago
+	options = !strip
+	source = atago-0.29.1-checksums.txt::https://github.com/nao1215/atago/releases/download/v0.29.1/checksums.txt
+	sha256sums = bf95ad9c01c7167a4b8ff9b9f4b5455033b889c9f859b615f564deafb3302a9e
+	source_x86_64 = atago-0.29.1-x86_64.tgz::https://github.com/nao1215/atago/releases/download/v0.29.1/atago_0.29.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = 361d20aa47038508297083e2828dbc9a0b2674fe6b34d679385af4ac0a62d98a
+	source_aarch64 = atago-0.29.1-aarch64.tgz::https://github.com/nao1215/atago/releases/download/v0.29.1/atago_0.29.1_linux_arm64.tar.gz
+	sha256sums_aarch64 = 090b0ef4655adbe77c7797c1079c0635ae6f85f9d185caba394cf3730b0201bd
+
+pkgname = atago-bin
