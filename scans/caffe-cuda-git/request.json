@@ -1,0 +1,8 @@
+{
+  "package": "caffe-cuda-git",
+  "aur_commit": "4856290764c0094af8c84384f65ae8753fb6c53f",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-11-29T17:10:45Z"
+}
