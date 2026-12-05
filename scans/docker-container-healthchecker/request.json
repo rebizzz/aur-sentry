@@ -1,0 +1,8 @@
+{
+  "package": "docker-container-healthchecker",
+  "aur_commit": "8c275bad65e08d4b649ba8e0ee0bc937da0bc51f",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-12-05T22:08:02Z"
+}
