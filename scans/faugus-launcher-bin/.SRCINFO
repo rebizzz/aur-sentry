@@ -1,0 +1,26 @@
+pkgbase = faugus-launcher-bin
+	pkgdesc = Simple and lightweight app for running Windows games using UMU-Launcher (upstream binary)
+	pkgver = 2.6.3
+	pkgrel = 1
+	url = https://github.com/Faugus/faugus-launcher
+	arch = any
+	license = MIT
+	depends = gtk4
+	depends = libadwaita
+	depends = libmanette
+	depends = icoextract
+	depends = python
+	depends = python-gobject
+	depends = python-requests
+	depends = python-pillow
+	depends = python-vdf
+	depends = python-psutil
+	optdepends = mangohud: performance overlay
+	optdepends = gamemode: feral gamemode integration
+	provides = faugus-launcher
+	conflicts = faugus-launcher
+	noextract = faugus-launcher-bin-2.6.3.deb
+	source = faugus-launcher-bin-2.6.3.deb::https://github.com/Faugus/faugus-launcher/releases/download/2.6.3/faugus-launcher_2.6.3-1_all.deb
+	sha256sums = 95479a0071a4a770d746d3d2b4fcc9ea5b27c3351f766ef0c2316abe8b37a648
+
+pkgname = faugus-launcher-bin
