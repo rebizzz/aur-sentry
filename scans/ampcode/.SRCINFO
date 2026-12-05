@@ -1,0 +1,24 @@
+pkgbase = ampcode
+	pkgdesc = Amp CLI — Sourcegraph's agentic coding tool
+	pkgver = 0.0.1796500835_g20916d
+	pkgrel = 1
+	url = https://ampcode.com
+	arch = x86_64
+	arch = aarch64
+	license = LicenseRef-proprietary
+	depends = glibc
+	optdepends = ripgrep: faster file search (amp downloads its own if missing)
+	provides = amp
+	conflicts = amp
+	conflicts = ampcode-bin
+	replaces = sourcegraph-amp
+	options = !strip
+	options = !debug
+	source = ampcode-0.0.1796500835_g20916d-npm.tgz::https://registry.npmjs.org/@sourcegraph/amp/-/amp-0.0.1796500835-g20916d.tgz
+	sha256sums = fcca332e5066fac96e2c6c56189a94d135920331ecc8298612cba7dfda8de23e
+	source_x86_64 = ampcode-0.0.1796500835_g20916d-x64::https://static.ampcode.com/cli/0.0.1796500835-g20916d/amp-linux-x64
+	sha256sums_x86_64 = b9e4dcd869701e5427a42c1e04e004e6d7919463c8091f4e460bb487b7012920
+	source_aarch64 = ampcode-0.0.1796500835_g20916d-arm64::https://static.ampcode.com/cli/0.0.1796500835-g20916d/amp-linux-arm64
+	sha256sums_aarch64 = 7ffac81e8f0106829556fe3bc634763dcd6472a916070d7e8640eb89f8deda35
+
+pkgname = ampcode
