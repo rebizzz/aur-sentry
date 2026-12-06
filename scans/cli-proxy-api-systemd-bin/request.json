@@ -1,0 +1,8 @@
+{
+  "package": "cli-proxy-api-systemd-bin",
+  "aur_commit": "5dcc08ed4b58e5b766b8ccedccc31b64e01b5211",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-12-06T13:56:17Z"
+}
