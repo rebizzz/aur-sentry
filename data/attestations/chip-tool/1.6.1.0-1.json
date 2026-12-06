@@ -1,0 +1,2623 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "chip-tool",
+    "version": "1.6.1.0-1",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "1b419387082a70eb303ae4915426af555f904132",
+    "pkgbuild_sha256": "d188bb5dbc19b26af11797e9e13da1871e4c25cd7d00512ef8a1a3fbf77df7d6",
+    "install_sha256": null
+  },
+  "analyzed_at": "2026-12-06T14:16:52.603529957+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "DYNAMIC_DOWNLOAD",
+      "file": "PKGBUILD",
+      "line": 11,
+      "severity": "LOW",
+      "description": "integrity verification bypassed ('SKIP') for non-VCS source archive"
+    },
+    {
+      "behavior": "CREDENTIAL_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "CRITICAL",
+      "description": "canary secret accessed during build: docs/.envrc"
+    },
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Found %s",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipped",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/libwebso\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/libwebsocket\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- libwebsockets-gcc15.patch",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf libwebsockets-gcc15.patch -q *",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Starting %s()...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -rf connectedhomeip",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --branch v1.6.1.0 --depth=1 https://github.com/project-chip/\"... connectedhomeip",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/project-chip/\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/project-chip/\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1426 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list --objects --stdin --not --all --quiet --alternate-refs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "./scripts/checkout_submodules.py --shallow --platform linux",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "python3 ./scripts/checkout_submodules.py --shallow --platform linux",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git -c core.symlinks=true -C /home/builder/build/src/connecte\"... submodule --quiet update --init --depth 1 third_party/nlassert/repo third_party/nlio/repo third_party/mbedtls/repo examples/common/QRCode/repo third_party/pigweed/repo third_party/openthread/repo third_party/ot-br-posix/repo third_party/cirque/repo third_party/nanopb/repo third_party/jsoncpp/repo third_party/editline/repo third_party/boringssl/repo/src third_party/libwebsockets/repo third_party/imgui/repo third_party/perfetto/repo third_party/lwip/repo third_party/abseil-cpp/src third_party/fuzztest third_party/googletest third_party/libdatachannel/repo third_party/libtrustymatter/repo ...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-submodule --quiet update --init --depth 1 third_party/nlassert/repo third_party/nlio/repo third_party/mbedtls/repo examples/common/QRCode/repo third_party/pigweed/repo third_party/openthread/repo third_party/ot-br-posix/repo third_party/cirque/repo third_party/nanopb/repo third_party/jsoncpp/repo third_party/editline/repo third_party/boringssl/repo/src third_party/libwebsockets/repo third_party/imgui/repo third_party/perfetto/repo third_party/lwip/repo third_party/abseil-cpp/src third_party/fuzztest third_party/googletest third_party/libdatachannel/repo third_party/libtrustymatter/repo third_party/imx-secure-enclave/r\"... third_party/ot-commissioner/repo third_party/uriparser/repo third_party/miniaudio/repo",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "basename /usr/lib/git-core/git-submodule",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sed -e s/-/ /",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git --exec-path",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "basename -- /usr/lib/git-core/git-submodule",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext usage: $dashless $USAGE",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "envsubst --variables usage: $dashless $USAGE",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "envsubst usage: $dashless $USAGE",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "uname -s",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git rev-parse --git-dir",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git rev-parse --git-path objects",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git rev-parse --is-inside-work-tree",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git rev-parse --show-prefix",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git rev-parse --show-toplevel",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sed -e s/-/_/g",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git submodule--helper update --quiet --init --depth=1 -- third_party/nlassert/repo third_party/nlio/repo third_party/mbedtls/repo examples/common/QRCode/repo third_party/pigweed/repo third_party/openthread/repo third_party/ot-br-posix/repo third_party/cirque/repo third_party/nanopb/repo third_party/jsoncpp/repo third_party/editline/repo third_party/boringssl/repo/src third_party/libwebsockets/repo third_party/imgui/repo third_party/perfetto/repo third_party/lwip/repo third_party/abseil-cpp/src third_party/fuzztest third_party/googletest third_party/libdatachannel/repo third_party/libtrustymatter/repo third_party/imx-secure-enclave/r\"... third_party/ot-commissioner/repo third_party/uriparser/repo third_party/miniaudio/repo",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path examples/common/QRCode/repo --name qrcode --url https://github.com/nayuki/QR-Cod\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/nayuki/QR-Cod\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/nayuki/QR-Cod\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/nayuki/QR-Cod\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1466 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/abseil-cpp/src --name third_party/abseil-cpp/src --url https://github.com/abseil/abseil\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/abseil/abseil\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/abseil/abseil\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/abseil/abseil\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1478 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/boringssl/repo/src --name third_party/boringssl/repo/src --url https://github.com/google/boring\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/google/boring\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/google/boring\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/google/boring\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1490 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/cirque/repo --name cirque --url https://github.com/openweave/cir\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/openweave/cir\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/openweave/cir\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/openweave/cir\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1502 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/editline/repo --name editline --url https://github.com/troglobit/edi\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/troglobit/edi\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/troglobit/edi\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/troglobit/edi\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1514 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/fuzztest --name third_party/fuzztest --url https://github.com/google/fuzzte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/google/fuzzte\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/google/fuzzte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/google/fuzzte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1526 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/googletest --name third_party/googletest --url https://github.com/google/google\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/google/google\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/google/google\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/google/google\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1538 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/imgui/repo --name third_party/imgui/repo --url https://github.com/ocornut/imgui",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/ocornut/imgui /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/ocornut/imgui",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/ocornut/imgui",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1550 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/imx-secure-enclave/r\"... --name third_party/imx-secure-enclave/r\"... --url https://github.com/nxp-imx/imx-s\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/nxp-imx/imx-s\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/nxp-imx/imx-s\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/nxp-imx/imx-s\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1562 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/jsoncpp/repo --name third_party/jsoncpp/repo --url https://github.com/open-source-p\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/open-source-p\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/open-source-p\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/open-source-p\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1574 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/libdatachannel/repo --name third_party/libdatachannel/repo --url https://github.com/paullouisagen\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/paullouisagen\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/paullouisagen\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/paullouisagen\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1586 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/libtrustymatter/repo --name third_party/libtrustymatter/repo --url https://github.com/nxp-imx/libtr\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/nxp-imx/libtr\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/nxp-imx/libtr\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/nxp-imx/libtr\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1598 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/libwebsockets/repo --name third_party/libwebsockets/repo --url https://github.com/warmcat/libwe\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/warmcat/libwe\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/warmcat/libwe\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/warmcat/libwe\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1610 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/lwip/repo --name third_party/lwip/repo --url https://github.com/lwip-tcpip/lw\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/lwip-tcpip/lw\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/lwip-tcpip/lw\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/lwip-tcpip/lw\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1622 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/mbedtls/repo --name mbedtls --url https://github.com/ARMmbed/mbedt\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/ARMmbed/mbedt\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/ARMmbed/mbedt\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/ARMmbed/mbedt\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1634 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/miniaudio/repo --name third_party/miniaudio/repo --url https://github.com/mackron/minia\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/mackron/minia\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/mackron/minia\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/mackron/minia\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1646 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/nanopb/repo --name nanopb --url https://github.com/nanopb/nanopb\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/nanopb/nanopb\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/nanopb/nanopb\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/nanopb/nanopb\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1658 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/nlassert/repo --name nlassert --url https://github.com/nestlabs/nlas\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/nestlabs/nlas\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/nestlabs/nlas\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/nestlabs/nlas\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1670 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/nlio/repo --name nlio --url https://github.com/nestlabs/nlio\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/nestlabs/nlio\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/nestlabs/nlio\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/nestlabs/nlio\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1682 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/openthread/repo --name openthread --url https://github.com/openthread/op\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/openthread/op\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/openthread/op\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/openthread/op\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1694 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/ot-br-posix/repo --name ot-br-posix --url https://github.com/openthread/ot\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/openthread/ot\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/openthread/ot\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/openthread/ot\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1706 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/ot-commissioner/repo --name third_party/ot-commissioner/repo --url https://github.com/openthread/ot\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1718 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/perfetto/repo --name perfetto --url https://github.com/google/perfet\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/google/perfet\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/google/perfet\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/google/perfet\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1730 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/pigweed/repo --name pigweed --url https://github.com/google/pigwee\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/google/pigwee\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/google/pigwee\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/google/pigwee\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1742 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/uriparser/repo --name third_party/uriparser/repo --url https://github.com/uriparser/uri\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/uriparser/uri\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/uriparser/uri\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/uriparser/uri\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1754 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 8518684c0f33d004fa93971be2c6a8ec\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 0",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... rev-list --objects --stdin --quiet --alternate-refs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git maintenance run --auto --quiet --detach",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 8518684c0f33d004fa93971be2c6a8ec\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 53",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 8518684c0f33d004fa93971be2c6a8ec\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 9ac7062b1860d895fb5a8cbf58c3e9ef\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 9ac7062b1860d895fb5a8cbf58c3e9ef\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1800 on a91e3b\"... --pack_header=2 867",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git repack -d -l -q --cruft --cruft-expiration=2.weeks.ago --write-midx",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 9ac7062b1860d895fb5a8cbf58c3e9ef\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git pack-objects --local --quiet --delta-base-offset --honor-pack-keep /home/builder/build/src/connecte\"... --keep-true-parents --non-empty --all --reflog --indexed-objects",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git pack-objects --local --quiet --delta-base-offset --honor-pack-keep /home/builder/build/src/connecte\"... --cruft --cruft-expiration=2.weeks.ago --non-empty",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git multi-pack-index write --no-progress --preferred-pack=pack-d5c0231ae3\"... --refs-snapshot=/home/builder/bu\"... --stdin-packs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 9cac8a6b38c1cbd45c77aee108411d58\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 9cac8a6b38c1cbd45c77aee108411d58\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1838 on a91e3b\"... --pack_header=2 2459",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 9cac8a6b38c1cbd45c77aee108411d58\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 16e86684b05a1d19d4ad71068fe6f977\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 16e86684b05a1d19d4ad71068fe6f977\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 54",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 16e86684b05a1d19d4ad71068fe6f977\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 79c39d2756d02db6887b4669c45cce0e\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 79c39d2756d02db6887b4669c45cce0e\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 4",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 79c39d2756d02db6887b4669c45cce0e\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 cc35c77e079518d249d34784ad80ab24\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin cc35c77e079518d249d34784ad80ab24\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1910 on a91e3b\"... --pack_header=2 396",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f cc35c77e079518d249d34784ad80ab24\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git multi-pack-index write --no-progress --preferred-pack=pack-986b9b3603\"... --refs-snapshot=/home/builder/bu\"... --stdin-packs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 6dae7eb4a5c3a169f3e298392bff4680\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 6dae7eb4a5c3a169f3e298392bff4680\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1948 on a91e3b\"... --pack_header=2 125",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 6dae7eb4a5c3a169f3e298392bff4680\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 8936b58fe26e8c3da834b8f60b06511d\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git multi-pack-index write --no-progress --preferred-pack=pack-371b942aef\"... --refs-snapshot=/home/builder/bu\"... --stdin-packs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 8936b58fe26e8c3da834b8f60b06511d\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 1986 on a91e3b\"... --pack_header=2 193",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 8936b58fe26e8c3da834b8f60b06511d\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 c0a1a5b32b28e0b85e45ca239e7353cc\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git multi-pack-index write --no-progress --preferred-pack=pack-922d99d96e\"... --refs-snapshot=/home/builder/bu\"... --stdin-packs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin c0a1a5b32b28e0b85e45ca239e7353cc\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2024 on a91e3b\"... --pack_header=2 221",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f c0a1a5b32b28e0b85e45ca239e7353cc\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 8519b8381f3c741ad1421f88237b1ded\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 8519b8381f3c741ad1421f88237b1ded\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 40",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 8519b8381f3c741ad1421f88237b1ded\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 443f6934d9007eb7076ab7825ba330f3\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 443f6934d9007eb7076ab7825ba330f3\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2073 on a91e3b\"... --pack_header=2 126",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 443f6934d9007eb7076ab7825ba330f3\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 95f8b30d83da8bf05f3e6b776919511f\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 95f8b30d83da8bf05f3e6b776919511f\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 10",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 95f8b30d83da8bf05f3e6b776919511f\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 98fcfb5a3e24db7d7bfde2855e64d69a\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 98fcfb5a3e24db7d7bfde2855e64d69a\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2122 on a91e3b\"... --pack_header=2 1344",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 98fcfb5a3e24db7d7bfde2855e64d69a\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 3d896ba0a37ff3ce73270ca5e230707f\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 3d896ba0a37ff3ce73270ca5e230707f\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2148 on a91e3b\"... --pack_header=2 115",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 3d896ba0a37ff3ce73270ca5e230707f\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 6a58fa8122c9bb8ee1644733d21b5677\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 6a58fa8122c9bb8ee1644733d21b5677\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2174 on a91e3b\"... --pack_header=2 1435",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 6a58fa8122c9bb8ee1644733d21b5677\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 9634bedb5b5a2ca38c1ee7108a9358a4\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 9634bedb5b5a2ca38c1ee7108a9358a4\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 29",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 9634bedb5b5a2ca38c1ee7108a9358a4\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 98bf4db69897b53434f3d0ba72e0a3ab\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 98bf4db69897b53434f3d0ba72e0a3ab\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2223 on a91e3b\"... --pack_header=2 149",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 98bf4db69897b53434f3d0ba72e0a3ab\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 c5892c5ae43830f939ed660ff8ac5f1b\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f c5892c5ae43830f939ed660ff8ac5f1b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 0e725502c2b17bb0a0c22ddd4bcaee90\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 0e725502c2b17bb0a0c22ddd4bcaee90\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 8bb5b30b2bd7c3e17101cfe9837d4ddf\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 8bb5b30b2bd7c3e17101cfe9837d4ddf\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2255 on a91e3b\"... --pack_header=2 724",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 8bb5b30b2bd7c3e17101cfe9837d4ddf\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git multi-pack-index write --no-progress --preferred-pack=pack-7e0cf9a315\"... --refs-snapshot=/home/builder/bu\"... --stdin-packs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 3f57749934a04187bbe55bb0a1cd104d\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 3f57749934a04187bbe55bb0a1cd104d\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2293 on a91e3b\"... --pack_header=2 255",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 3f57749934a04187bbe55bb0a1cd104d\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git multi-pack-index write --no-progress --preferred-pack=pack-7c826f4349\"... --refs-snapshot=/home/builder/bu\"... --stdin-packs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 8922c6a5e8f5206cfb0c8f1b0b89b76a\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 8922c6a5e8f5206cfb0c8f1b0b89b76a\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 34",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 8922c6a5e8f5206cfb0c8f1b0b89b76a\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 c1bbc165292877349b219a12498c1e76\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin c1bbc165292877349b219a12498c1e76\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2354 on a91e3b\"... --pack_header=2 4124",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f c1bbc165292877349b219a12498c1e76\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 8bc35d07baf8000f8db57674a23c5e06\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 8bc35d07baf8000f8db57674a23c5e06\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2380 on a91e3b\"... --pack_header=2 4541",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 8bc35d07baf8000f8db57674a23c5e06\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git multi-pack-index write --no-progress --preferred-pack=pack-34ae1c1b75\"... --refs-snapshot=/home/builder/bu\"... --stdin-packs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 04d8b8df5e0c6bf6c06e472540c01594\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 04d8b8df5e0c6bf6c06e472540c01594\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 72",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 04d8b8df5e0c6bf6c06e472540c01594\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git -c core.symlinks=true -C /home/builder/build/src/connecte\"... submodule --quiet update --init --depth 1 --recursive third_party/openthread/repo third_party/libdatachannel/repo third_party/ot-commissioner/repo",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-submodule --quiet update --init --depth 1 --recursive third_party/openthread/repo third_party/libdatachannel/repo third_party/ot-commissioner/repo",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git submodule--helper update --quiet --recursive --init --depth=1 -- third_party/openthread/repo third_party/libdatachannel/repo third_party/ot-commissioner/repo",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper update --recursive --super-prefix=third_party/libda\"... --jobs=1 --quiet --init --depth=1",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path deps/json --name deps/json --url https://github.com/nlohmann/json\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/nlohmann/json\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/nlohmann/json\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/nlohmann/json\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2458 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path deps/libjuice --name deps/libjuice --url https://github.com/paullouisagen\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2470 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path deps/libsrtp --name deps/libsrtp --url https://github.com/cisco/libsrtp\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/cisco/libsrtp\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/cisco/libsrtp\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/cisco/libsrtp\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2482 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path deps/plog --name deps/plog --url https://github.com/SergiusTheBes\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/SergiusTheBes\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/SergiusTheBes\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/SergiusTheBes\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2494 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path deps/usrsctp --name deps/usrsctp --url https://github.com/paullouisagen\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2506 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 55f93686c01528224f448c19128836e7\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 55f93686c01528224f448c19128836e7\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2529 on a91e3b\"... --pack_header=2 982",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 55f93686c01528224f448c19128836e7\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git multi-pack-index write --no-progress --preferred-pack=pack-855c14ab32\"... --refs-snapshot=/home/builder/bu\"... --stdin-packs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 3c40a3545b6b1b62c7adee7f8f2bd58a\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 3c40a3545b6b1b62c7adee7f8f2bd58a\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 28",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 3c40a3545b6b1b62c7adee7f8f2bd58a\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 24b3bf8f19b6f5ab4cd2bcceb4f4064e\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 24b3bf8f19b6f5ab4cd2bcceb4f4064e\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2592 on a91e3b\"... --pack_header=2 123",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 24b3bf8f19b6f5ab4cd2bcceb4f4064e\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 94899e0b926ac1b0f4750bfbd495167b\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 94899e0b926ac1b0f4750bfbd495167b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 30",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 94899e0b926ac1b0f4750bfbd495167b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 fec583d54493f879d2ae44a743423bf8\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin fec583d54493f879d2ae44a743423bf8\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 26",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f fec583d54493f879d2ae44a743423bf8\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper update --recursive --super-prefix=third_party/opent\"... --jobs=1 --quiet --init --depth=1",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/mbedtls/repo --name third_party/mbedtls/repo --url https://github.com/Mbed-TLS/mbed\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/Mbed-TLS/mbed\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/Mbed-TLS/mbed\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/Mbed-TLS/mbed\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2657 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 e185d7fd85499c8ce5ca2a54f5cf8fe7\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin e185d7fd85499c8ce5ca2a54f5cf8fe7\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2680 on a91e3b\"... --pack_header=2 927",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f e185d7fd85499c8ce5ca2a54f5cf8fe7\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path framework --name framework --url https://github.com/Mbed-TLS/mbed\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2696 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 457996474728cb8e968ed21953b72f74\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 457996474728cb8e968ed21953b72f74\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2719 on a91e3b\"... --pack_header=2 186",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 457996474728cb8e968ed21953b72f74\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper update --recursive --super-prefix=third_party/ot-co\"... --jobs=1 --quiet --init --depth=1",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/COSE-C/repo --name third_party/COSE-C/repo --url https://github.com/wgtdkp/COSE-C\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/wgtdkp/COSE-C\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/wgtdkp/COSE-C\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/wgtdkp/COSE-C\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2736 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/cn-cbor/repo --name third_party/cn-cbor/repo --url https://github.com/jimsch/cn-cbo\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/jimsch/cn-cbo\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/jimsch/cn-cbo\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/jimsch/cn-cbo\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2748 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/fmtlib/repo --name third_party/fmtlib/repo --url https://github.com/fmtlib/fmt.gi\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/fmtlib/fmt.gi\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/fmtlib/fmt.gi\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/fmtlib/fmt.gi\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2760 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/googletest/repo --name third_party/googletest/repo --url https://github.com/google/google\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2772 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/json/repo --name third_party/json/repo --url https://github.com/nlohmann/json\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2784 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/libevent/repo --name third_party/libevent/repo --url https://github.com/libevent/libe\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/libevent/libe\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/libevent/libe\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/libevent/libe\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2796 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/mbedtls/repo --name third_party/mbedtls/repo --url https://github.com/ARMmbed/mbedt\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2808 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git submodule--helper clone --quiet --depth=1 --path third_party/mdns/repo --name third_party/mdns/repo --url https://github.com/wgtdkp/mdns.g\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git clone --no-checkout --quiet --depth=1 --separate-git-dir /home/builder/build/src/connecte\"... -- https://github.com/wgtdkp/mdns.g\"... /home/builder/build/src/connecte\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/wgtdkp/mdns.g\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/wgtdkp/mdns.g\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2820 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 9401d5859e049585dd45dd1f689b6caf\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 9401d5859e049585dd45dd1f689b6caf\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 0385f09964c5f2b1fee85189e931c607\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 0385f09964c5f2b1fee85189e931c607\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... unpack-objects -q --pack_header=2 25",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 0385f09964c5f2b1fee85189e931c607\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 40626af88bd7df9a5fb80be7b25ac85b\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 40626af88bd7df9a5fb80be7b25ac85b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2868 on a91e3b\"... --pack_header=2 118",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 40626af88bd7df9a5fb80be7b25ac85b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 93748a946684defd1494d5585dbc912e\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git multi-pack-index write --no-progress --preferred-pack=pack-1f5624c6ef\"... --refs-snapshot=/home/builder/bu\"... --stdin-packs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 93748a946684defd1494d5585dbc912e\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2907 on a91e3b\"... --pack_header=2 271",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 93748a946684defd1494d5585dbc912e\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 bde57124187c5732c026ffb9357c0491\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin bde57124187c5732c026ffb9357c0491\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2946 on a91e3b\"... --pack_header=2 1473",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f bde57124187c5732c026ffb9357c0491\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git multi-pack-index write --no-progress --preferred-pack=pack-4c54bf2649\"... --refs-snapshot=/home/builder/bu\"... --stdin-packs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 4c908dde58ef780eeefcc9df4db3063c\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 4c908dde58ef780eeefcc9df4db3063c\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 2985 on a91e3b\"... --pack_header=2 169",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 4c908dde58ef780eeefcc9df4db3063c\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 c765c831e5c2a0971410692f92f7a81d\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git multi-pack-index write --no-progress --preferred-pack=pack-394843d7fb\"... --refs-snapshot=/home/builder/bu\"... --stdin-packs",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin c765c831e5c2a0971410692f92f7a81d\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 3024 on a91e3b\"... --pack_header=2 921",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f c765c831e5c2a0971410692f92f7a81d\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 3040 on a91e3b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 2a3e2c5ea053c14b745dbdf41f609b1e\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git fetch --quiet --depth=1 origin 2a3e2c5ea053c14b745dbdf41f609b1e\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git --shallow-file /home/builder/build/src/connecte\"... index-pack --stdin --fix-thin --keep=fetch-pack 3063 on a91e3b\"... --pack_header=2 195",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f 2a3e2c5ea053c14b745dbdf41f609b1e\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list -n 1 a6eb0c5d5ad91f6f834a1c90798e651e\"... --not --all",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git checkout -q -f a6eb0c5d5ad91f6f834a1c90798e651e\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "patch -Np1 -i /home/builder/build/src/libwebso\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Sources are ready.",
+        "parent": null,
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "140.82.114.4",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "140.82.114.3",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "140.82.112.4",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      }
+    ],
+    "filesystem": [
+      {
+        "path": "docs/.envrc",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T14:16:52.309013123+00:00",
+        "phase": "build"
+      }
+    ]
+  },
+  "package_analysis": {
+    "available": false,
+    "file_count": 0,
+    "elf_object_count": 0,
+    "elf_objects": [],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "UNSUPPORTED",
+  "external_intelligence": [
+    {
+      "source": "osv.dev",
+      "summary": "Improper Certificate Validation in openssl (GHSA-34p9-f4q3-c4r7)",
+      "url": "https://osv.dev/vulnerability/GHSA-34p9-f4q3-c4r7"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "`openssl` `X509NameBuilder::build` returned object is not thread safe (GHSA-3gxf-9r58-2ghg)",
+      "url": "https://osv.dev/vulnerability/GHSA-3gxf-9r58-2ghg"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "rust-openssl Use-After-Free in `Md::fetch` and `Cipher::fetch` (GHSA-4fcv-w3qc-ppgg)",
+      "url": "https://osv.dev/vulnerability/GHSA-4fcv-w3qc-ppgg"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "`openssl` `X509Extension::new` and `X509Extension::new_nid` null pointer dereference (GHSA-6hcf-g6gr-hhcr)",
+      "url": "https://osv.dev/vulnerability/GHSA-6hcf-g6gr-hhcr"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "openssl npm package vulnerable to command execution (GHSA-75w2-qv55-x7fv)",
+      "url": "https://osv.dev/vulnerability/GHSA-75w2-qv55-x7fv"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "rust-openssl has incorrect bounds assertion in aes key wrap (GHSA-8c75-8mhr-p7r9)",
+      "url": "https://osv.dev/vulnerability/GHSA-8c75-8mhr-p7r9"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Code injection in npm git (GHSA-9gqr-xp86-f87h)",
+      "url": "https://osv.dev/vulnerability/GHSA-9gqr-xp86-f87h"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "`openssl` `SubjectAlternativeName` and `ExtendedKeyUsage::other` allow arbitrary file read (GHSA-9qwg-crg9-m2vc)",
+      "url": "https://osv.dev/vulnerability/GHSA-9qwg-crg9-m2vc"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "rust-openssl: rustMdCtxRef::digest_final() writes past caller buffer with no length check (GHSA-ghm9-cr32-g9qj)",
+      "url": "https://osv.dev/vulnerability/GHSA-ghm9-cr32-g9qj"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "rust-openssl: Unchecked callback length in PSK/cookie trampolines leaks adjacent memory to peer (GHSA-hppc-g8h3-xhp3)",
+      "url": "https://osv.dev/vulnerability/GHSA-hppc-g8h3-xhp3"
+    }
+  ],
+  "verdict": "MALICIOUS",
+  "evidence_hash": "1022b58de89fa442dc850b65de45f7d885830bfb2f9d3f71d03505156847220b",
+  "signature": null
+}
