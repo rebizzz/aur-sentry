@@ -1,0 +1,8 @@
+{
+  "package": "cargo-mutants-bin",
+  "aur_commit": "d5e4f1708cd1c9e884ea6ed4ee7f479e386a9623",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-12-06T03:30:56Z"
+}
