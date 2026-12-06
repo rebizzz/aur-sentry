@@ -1,0 +1,27 @@
+pkgbase = cromma-code-bin
+	pkgdesc = The playful desktop terminal for Claude Code and Codex: watch agents work as a game and dispatch worker bees
+	pkgver = 1.0.33
+	pkgrel = 1
+	url = https://cromma.ai/code
+	arch = x86_64
+	license = LicenseRef-Proprietary
+	depends = curl
+	depends = alsa-lib
+	depends = libxkbcommon
+	depends = libxkbcommon-x11
+	depends = vulkan-icd-loader
+	depends = mesa
+	depends = gcc-libs
+	depends = hicolor-icon-theme
+	optdepends = vulkan-radeon: AMD GPU support
+	optdepends = vulkan-intel: Intel GPU support
+	optdepends = nvidia-utils: NVIDIA GPU support
+	provides = crommacode
+	conflicts = crommacode
+	noextract = crommacode-1.0.33.deb
+	options = !strip
+	options = !debug
+	source = crommacode-1.0.33.deb::https://dl.cromma.ai/code/artifacts/1.0.33/CrommaCode-1.0.33-linux-amd64.deb
+	sha256sums = ce58f801cc9d0c6c5029ee6b209ee971535480c2c3d10f915e0b140da0dbcb9c
+
+pkgname = cromma-code-bin
