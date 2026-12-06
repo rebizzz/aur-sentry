@@ -1,0 +1,8 @@
+{
+  "package": "ceph-bin",
+  "aur_commit": "02a6b6dd5d536b4636e69b8870123900278ae38f",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-12-06T13:55:36Z"
+}
