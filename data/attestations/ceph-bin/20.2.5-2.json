@@ -1,0 +1,1567 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "ceph-bin",
+    "version": "20.2.5-2",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "02a6b6dd5d536b4636e69b8870123900278ae38f",
+    "pkgbuild_sha256": "5313dd058e3fdaaf24335fd1096bc331c342aa3e6f5c4b155a7cb66ee149477d",
+    "install_sha256": null
+  },
+  "analyzed_at": "2026-12-06T14:03:08.584733707+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "xargs -I@ printf %s::%s  @_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_common_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_compressor_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_crypto_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_erasure_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  librados_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  libcephfs_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  librbd_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  librgw_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  libcephsqlite_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  python_ceph_common_20.2.5_2.tar.\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  python_rados_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  python_rbd_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  python_cephfs_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  python_rgw_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_tools_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_test_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_volume_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_rados_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_base_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_mon_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_mgr_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_osd_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_mds_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_rbd_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_cephfs_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_rgw_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_node_proxy_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  ceph_node_exporter_20.2.5_2.tar.\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  cephfs_top_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "printf %s::%s  cephfs_shell_20.2.5_2.tar.zst https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Downloading %s...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_common_20.2.5_2.tar.zst.par\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_common_\"... /home/builder/build/ceph_common_\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_compressor_20.2.5_2.tar.zst\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_compres\"... /home/builder/build/ceph_compres\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_crypto_20.2.5_2.tar.zst.par\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_crypto_\"... /home/builder/build/ceph_crypto_\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_erasure_20.2.5_2.tar.zst.pa\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_erasure\"... /home/builder/build/ceph_erasure\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o librados_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/librados_20.\"... /home/builder/build/librados_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o libcephfs_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/libcephfs_20\"... /home/builder/build/libcephfs_20\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o librbd_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/librbd_20.2.\"... /home/builder/build/librbd_20.2.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o librgw_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/librgw_20.2.\"... /home/builder/build/librgw_20.2.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o libcephsqlite_20.2.5_2.tar.zst.p\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/libcephsqlit\"... /home/builder/build/libcephsqlit\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o python_ceph_common_20.2.5_2.tar.\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/python_ceph_\"... /home/builder/build/python_ceph_\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o python_rados_20.2.5_2.tar.zst.pa\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/python_rados\"... /home/builder/build/python_rados\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o python_rbd_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/python_rbd_2\"... /home/builder/build/python_rbd_2\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o python_cephfs_20.2.5_2.tar.zst.p\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/python_cephf\"... /home/builder/build/python_cephf\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o python_rgw_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/python_rgw_2\"... /home/builder/build/python_rgw_2\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_tools_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_tools_2\"... /home/builder/build/ceph_tools_2\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_test_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_test_20\"... /home/builder/build/ceph_test_20\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_volume_20.2.5_2.tar.zst.par\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_volume_\"... /home/builder/build/ceph_volume_\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_rados_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_rados_2\"... /home/builder/build/ceph_rados_2\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_base_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_base_20\"... /home/builder/build/ceph_base_20\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_mon_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_mon_20.\"... /home/builder/build/ceph_mon_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_mgr_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_mgr_20.\"... /home/builder/build/ceph_mgr_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_osd_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_osd_20.\"... /home/builder/build/ceph_osd_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_mds_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_mds_20.\"... /home/builder/build/ceph_mds_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_rbd_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_rbd_20.\"... /home/builder/build/ceph_rbd_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_cephfs_20.2.5_2.tar.zst.par\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_cephfs_\"... /home/builder/build/ceph_cephfs_\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_rgw_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_rgw_20.\"... /home/builder/build/ceph_rgw_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_node_proxy_20.2.5_2.tar.zst\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_node_pr\"... /home/builder/build/ceph_node_pr\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o ceph_node_exporter_20.2.5_2.tar.\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/ceph_node_ex\"... /home/builder/build/ceph_node_ex\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o cephfs_top_20.2.5_2.tar.zst.part https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/cephfs_top_2\"... /home/builder/build/cephfs_top_2\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o cephfs_shell_20.2.5_2.tar.zst.pa\"... https://github.com/bazaah/aur-ce\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/cephfs_shell\"... /home/builder/build/cephfs_shell\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_common_\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Passed",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_compres\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_crypto_\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_erasure\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/librados_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/libcephfs_20\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/librbd_20.2.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/librgw_20.2.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/libcephsqlit\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/python_ceph_\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/python_rados\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/python_rbd_2\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/python_cephf\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/python_rgw_2\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_tools_2\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_test_20\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_volume_\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_rados_2\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_base_20\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_mon_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_mgr_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_osd_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_mds_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_rbd_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_cephfs_\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_rgw_20.\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_node_pr\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/ceph_node_ex\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/cephfs_top_2\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/cephfs_shell\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_com\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_common_\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_compres\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_cry\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_crypto_\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_era\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_erasure\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/librados\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/librados_20.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/libcephf\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/libcephfs_20\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/librbd_2\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/librbd_20.2.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/librgw_2\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/librgw_20.2.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/libcephs\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/libcephsqlit\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/python_c\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/python_ceph_\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/python_r\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/python_rados\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/python_rbd_2\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/python_cephf\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/python_rgw_2\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_too\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_tools_2\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_tes\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_test_20\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_vol\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_volume_\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_rad\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_rados_2\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_bas\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_base_20\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_mon\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_mon_20.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_mgr\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_mgr_20.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_osd\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_osd_20.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_mds\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_mds_20.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_rbd\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_rbd_20.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_cep\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_cephfs_\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_rgw\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_rgw_20.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/ceph_nod\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_node_pr\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/ceph_node_ex\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/cephfs_t\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/cephfs_top_2\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/cephfs_s\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/cephfs_shell\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Sources are ready.",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... pacman -U --noconfirm /pkg/ceph-bin-20.2.5-2-x86_64.pk\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.584436322+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "env GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... pacman -U --noconfirm /pkg/ceph-bin-20.2.5-2-x86_64.pk\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.584436322+00:00",
+        "phase": "install"
+      },
+      {
+        "command": "pacman -U --noconfirm /pkg/ceph-bin-20.2.5-2-x86_64.pk\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T14:03:08.584436322+00:00",
+        "phase": "install"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "140.82.114.4",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "185.199.109.133",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-06T14:03:08.563820923+00:00",
+        "phase": "build"
+      }
+    ],
+    "filesystem": []
+  },
+  "package_analysis": {
+    "available": true,
+    "file_count": 2712,
+    "elf_object_count": 49,
+    "elf_objects": [
+      {
+        "path": "usr/bin/ceph_rgw_multiparser",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-mds",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-dedup-daemon",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/rbd-nbd",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/rbd",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph_perf_objectstore",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph_bench_log",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph_radosacl",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-monstore-tool",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-fuse",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-dencoder",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/monmaptool",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/radosgw-es",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-mgr",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/cephfs-table-tool",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/rbd-replay",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-exporter",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph_rgw_jsonparser",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/rados",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/osdmaptool",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/cephfs-journal-tool",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/mount.ceph",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-client-debug",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-erasure-code-tool",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/radosgw-admin",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph_erasure_code_benchmark",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/radosgw-token",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/cephfs-mirror",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/radosgw-object-expirer",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-diff-sorted",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/libcephfsd",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-mon",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/radosgw",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/cephfs-data-scan",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/rgw-policy-check",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph_omapbench",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-dedup-tool",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-osd",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-objectstore-tool",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-syn",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/rbd-mirror",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph_perf_msgr_client",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph_perf_local",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-bluestore-tool",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-immutable-object-cache",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/rbd-fuse",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph-kvstore-tool",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph_perf_msgr_server",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      },
+      {
+        "path": "usr/bin/ceph_objectstore_bench",
+        "arch": "Advanced Micro Devices X86-64",
+        "stripped": true,
+        "pie": true
+      }
+    ],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "DIVERGED",
+  "external_intelligence": [],
+  "verdict": "SUSPICIOUS",
+  "evidence_hash": "3c6bfa5c1463d71a0400e8ff03d1fdc418b7b8d15f2064344bc0ab3d03afeb5c",
+  "signature": null
+}
