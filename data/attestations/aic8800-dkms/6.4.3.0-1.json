@@ -1,0 +1,348 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "aic8800-dkms",
+    "version": "6.4.3.0-1",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "c3cc6a0be2bfaed260ea0aa2c76f1a848af6b406",
+    "pkgbuild_sha256": "3e8b59b7e7b428f2906c255ee33b0eec6e2b401b146c12674ce5e201cc2635a5",
+    "install_sha256": null
+  },
+  "analyzed_at": "2026-12-06T13:58:05.125709876+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "OBFUSCATION",
+      "file": "PKGBUILD",
+      "line": 1,
+      "severity": "HIGH",
+      "description": "Multiple short variable definitions (3 found) - possible command splicing obfuscation"
+    },
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Downloading %s...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o aic8800-dkms.deb.part https://linux.brostrend.com/aic8\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/aic8800-dkms\"... /home/builder/build/aic8800-dkms\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Found %s",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/aic8800-dkms\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Passed",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/0001-Fix-DKM\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha512sum /home/builder/build/0002-Fix-ker\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/aic8800-\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/aic8800-dkms\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- aic8800-dkms.deb",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf aic8800-dkms.deb -q *",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting %s with %s",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -xf aic8800-dkms.deb",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/0001-Fix\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/0001-Fix-DKM\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- 0001-Fix-DKMS-config.patch",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf 0001-Fix-DKMS-config.patch -q *",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/0002-Fix\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/0002-Fix-ker\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- 0002-Fix-kernel-logs.patch",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf 0002-Fix-kernel-logs.patch -q *",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Starting %s()...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "tar xvzf data.tar.gz",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gzip -d",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext A failure occurred in %s().",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext ERROR:",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Aborting...",
+        "parent": null,
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "185.199.111.153",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-06T13:58:05.118845588+00:00",
+        "phase": "build"
+      }
+    ],
+    "filesystem": []
+  },
+  "package_analysis": {
+    "available": false,
+    "file_count": 0,
+    "elf_object_count": 0,
+    "elf_objects": [],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "UNSUPPORTED",
+  "external_intelligence": [],
+  "verdict": "SUSPICIOUS",
+  "evidence_hash": "c39c8186f7883ae7024ff762385c5350f483e9d08fc4139092f40ef927e24102",
+  "signature": null
+}
