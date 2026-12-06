@@ -1,0 +1,8 @@
+{
+  "package": "cargo-steward-bin",
+  "aur_commit": "f57fa0f9cbe2eceae9abc67af7bc091cebd4cd8e",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-12-06T03:31:07Z"
+}
