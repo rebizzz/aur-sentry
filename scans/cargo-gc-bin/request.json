@@ -1,0 +1,8 @@
+{
+  "package": "cargo-gc-bin",
+  "aur_commit": "cb98811e9842200bfc7c29fe51a62e12e0b00a46",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-12-06T03:30:32Z"
+}
