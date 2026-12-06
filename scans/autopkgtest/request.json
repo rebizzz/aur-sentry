@@ -1,0 +1,8 @@
+{
+  "package": "autopkgtest",
+  "aur_commit": "90706cb290ffb3ded11bddac058baee51b4606aa",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-12-06T03:30:00Z"
+}
