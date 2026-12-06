@@ -1,0 +1,509 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "deepseek-harness-desktop",
+    "version": "0.2.3alpha.4-1",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "5016a00231eb2b56d4dacdb774b3e40cb69a03e6",
+    "pkgbuild_sha256": "c48ea771704cf48cb0a560df0a8f11d7a333ce27e02f6993c3669e4a46abe5ba",
+    "install_sha256": "43381bf9efc932fa879654044c04d0fc231779e18b9f340a3a02e5e1eaa1809e"
+  },
+  "analyzed_at": "2026-12-06T03:39:35.794324683+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "OBFUSCATION",
+      "file": "PKGBUILD",
+      "line": 1,
+      "severity": "HIGH",
+      "description": "Multiple short variable definitions (5 found) - possible command splicing obfuscation"
+    },
+    {
+      "behavior": "CREDENTIAL_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "CRITICAL",
+      "description": "canary secret accessed during build: /home/builder/build/deepseek-harness-linux.env, apps/desktop/.env.macos.example, apps/desktop/.env.windows.example, apps/desktop/config/macos-packaging/macos-signing.env.example, apps/desktop/config/macos-packaging/production.env.example, apps/desktop/config/macos-packaging/test.env.example, apps/desktop/config/windows-packaging/production.env.example, apps/desktop/config/windows-packaging/test.env.example, apps/desktop/config/windows-packaging/windows-signing.env.example, deepseek-harness-linux.env, apps/desktop/.env.linux, /home/builder/build/src/deepseek-harness-linux.env"
+    },
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Cloning %s %s repo...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin --mirror https://github.com/deepseek-ai/d\"... /home/builder/build/deepseek-har\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git remote-https origin https://github.com/deepseek-ai/d\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git-remote-htt\"... origin https://github.com/deepseek-ai/d\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git index-pack --stdin --fix-thin --keep=fetch-pack 953 on a8a314e\"... --check-self-contained-and-conne\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/lib/git-core/git rev-list --objects --stdin --not --all --quiet --alternate-refs",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git -c safe.bareRepository=all -C /home/builder/build/deepseek-har\"... rev-parse --absolute-git-dir",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/deepseek-har\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Found %s",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipped",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/linux-deskto\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Passed",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/deepseek-har\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Creating working copy of %s %s r\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git clone --origin=origin -s /home/builder/build/deepseek-har\"... deepseek-harness-desktop",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/bin/sh -c git-upload-pack '/home/builder/b\"... git-upload-pack '/home/builder/b\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git-upload-pack /home/builder/build/deepseek-har\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git tag -l --format=%(tag) dsh-v0.2.3-alpha.4",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git checkout --force --no-track -B makepkg dsh-v0.2.3-alpha.4 --",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/linux-de\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/linux-deskto\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- linux-desktop.patch",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf linux-desktop.patch -q *",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/deepseek\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/deepseek-har\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- deepseek-harness-linux.env",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf deepseek-harness-linux.env -q *",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Starting %s()...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "git checkout -- .",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f apps/desktop/scripts/linux-runti\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "patch -Np1 --no-backup-if-mismatch -i /home/builder/build/src/linux-de\"...",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "install -Dm644 /home/builder/build/src/deepseek\"... apps/desktop/.env.linux",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Sources are ready.",
+        "parent": null,
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "140.82.113.4",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      }
+    ],
+    "filesystem": [
+      {
+        "path": "/home/builder/build/deepseek-harness-linux.env",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "path": "apps/desktop/.env.macos.example",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "path": "apps/desktop/.env.windows.example",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "path": "apps/desktop/config/macos-packaging/macos-signing.env.example",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "path": "apps/desktop/config/macos-packaging/production.env.example",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "path": "apps/desktop/config/macos-packaging/test.env.example",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "path": "apps/desktop/config/windows-packaging/production.env.example",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "path": "apps/desktop/config/windows-packaging/test.env.example",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "path": "apps/desktop/config/windows-packaging/windows-signing.env.example",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "path": "deepseek-harness-linux.env",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "path": "apps/desktop/.env.linux",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      },
+      {
+        "path": "/home/builder/build/src/deepseek-harness-linux.env",
+        "operation": "canary_access",
+        "timestamp": "2026-12-06T03:39:35.690228955+00:00",
+        "phase": "build"
+      }
+    ]
+  },
+  "package_analysis": {
+    "available": false,
+    "file_count": 0,
+    "elf_object_count": 0,
+    "elf_objects": [],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "UNSUPPORTED",
+  "external_intelligence": [
+    {
+      "source": "osv.dev",
+      "summary": "pnpm vulnerable to Command Injection via environment variable substitution (GHSA-2phv-j68v-wwqx)",
+      "url": "https://osv.dev/vulnerability/GHSA-2phv-j68v-wwqx"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm: pacquet trust-lockfile install can create dependency symlinks outside the project (GHSA-2rx9-3g3h-c2jv)",
+      "url": "https://osv.dev/vulnerability/GHSA-2rx9-3g3h-c2jv"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm v10+ Bypass \"Dependency lifecycle scripts execution disabled by default\" (GHSA-379q-355j-w6rj)",
+      "url": "https://osv.dev/vulnerability/GHSA-379q-355j-w6rj"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm: Repository config can expand victim environment secrets into registry requests before scripts run (GHSA-3qhv-2rgh-x77r)",
+      "url": "https://osv.dev/vulnerability/GHSA-3qhv-2rgh-x77r"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm: Reserved bin name deletes PNPM_HOME during global remove (GHSA-4gxm-v5v7-fqc4)",
+      "url": "https://osv.dev/vulnerability/GHSA-4gxm-v5v7-fqc4"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm: Unsafe default behavior breaks integrity check (GHSA-54hh-g5mx-jqcp)",
+      "url": "https://osv.dev/vulnerability/GHSA-54hh-g5mx-jqcp"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm incorrectly parses tar archives relative to specification (GHSA-5r98-f33j-g8h7)",
+      "url": "https://osv.dev/vulnerability/GHSA-5r98-f33j-g8h7"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm: Manifest identity spoof satisfies allowBuilds and runs attacker lifecycle (GHSA-5wx6-mg75-v57r)",
+      "url": "https://osv.dev/vulnerability/GHSA-5wx6-mg75-v57r"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm: Binary ZIP extraction allows arbitrary file write via path traversal (Zip Slip) (GHSA-6pfh-p556-v868)",
+      "url": "https://osv.dev/vulnerability/GHSA-6pfh-p556-v868"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "pnpm has Windows-specific tarball Path Traversal (GHSA-6x96-7vc8-cm3p)",
+      "url": "https://osv.dev/vulnerability/GHSA-6x96-7vc8-cm3p"
+    }
+  ],
+  "verdict": "MALICIOUS",
+  "evidence_hash": "a868c4b331dc6776bcdadde3f9ffcc0c64da7b70ae63a1ae62fa7cd0388909ff",
+  "signature": null
+}
