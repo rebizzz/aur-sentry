@@ -1,0 +1,456 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "altus",
+    "version": "5.9.0-1",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "82f1167d1317279f00295f61a2091e747527a3be",
+    "pkgbuild_sha256": "94ca85b189f7452f5cd0abea45a7c0d90c36eccce75dd201f489a9963529135c",
+    "install_sha256": null
+  },
+  "analyzed_at": "2026-12-07T03:50:38.680387096+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "DYNAMIC_DOWNLOAD",
+      "file": "PKGBUILD",
+      "line": 116,
+      "severity": "LOW",
+      "description": "unlocked npm/bun/yarn install during build (unpinned dependency risk)"
+    },
+    {
+      "behavior": "DYNAMIC_DOWNLOAD",
+      "file": "PKGBUILD",
+      "line": 172,
+      "severity": "LOW",
+      "description": "unlocked npm/bun/yarn install during build (unpinned dependency risk)"
+    },
+    {
+      "behavior": "OBFUSCATION",
+      "file": "PKGBUILD",
+      "line": 1,
+      "severity": "HIGH",
+      "description": "Multiple short variable definitions (5 found) - possible command splicing obfuscation"
+    },
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Downloading %s...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o altus-5.9.0.tar.gz.part https://github.com/amanharwara/a\"...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/altus-5.9.0.\"... /home/builder/build/altus-5.9.0.\"...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Found %s",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/altus-5.9.0.\"...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Passed",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/altus.js",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/altus.sh",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/altus-5.\"...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/altus-5.9.0.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- altus-5.9.0.tar.gz",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting %s with %s",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -xf altus-5.9.0.tar.gz",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/altus.js",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/altus.js /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- altus.js",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf altus.js -q *",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/altus.sh",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/altus.sh /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- altus.sh",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf altus.sh -q *",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Starting %s()...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "find /home/builder/build/src ( -name .* -o -name node_modules -o -name resources ) -prune -o -type f -name package.json -printf %h\\\\n",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "jq -er ((.dependencies // {}) + (.devDe\"... /home/builder/build/src/altus-5.\"...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sed s/^[^0-9",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[0-9",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "head -1",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sed s/\\\\..*//",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "find /home/builder/build/src/altus-5.\"... -name package.json ! -path */node_modules/* -exec jq -r .. | (.electron? // empty) | str\"... {} +",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "jq -r .. | (.electron? // empty) | str\"... /home/builder/build/src/altus-5.\"...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sed -i -e \\n\\t\\ts/@electronversion@/45/g\\n\\t\\ts/\"... /home/builder/build/src/altus.sh",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext A failure occurred in %s().",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext ERROR:",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Aborting...",
+        "parent": null,
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "140.82.113.3",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "140.82.114.9",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-07T03:50:38.674572131+00:00",
+        "phase": "build"
+      }
+    ],
+    "filesystem": []
+  },
+  "package_analysis": {
+    "available": false,
+    "file_count": 0,
+    "elf_object_count": 0,
+    "elf_objects": [],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "UNSUPPORTED",
+  "external_intelligence": [
+    {
+      "source": "osv.dev",
+      "summary": "npm Vulnerable to Global node_modules Binary Overwrite (GHSA-4328-8hgf-7wjr)",
+      "url": "https://osv.dev/vulnerability/GHSA-4328-8hgf-7wjr"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Yarn Improper link resolution before file access (Link Following) (GHSA-5xf4-f2fq-f69j)",
+      "url": "https://osv.dev/vulnerability/GHSA-5xf4-f2fq-f69j"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "zip: AES Entry HMAC Authentication Bypass on Premature EOF (GHSA-8hxf-qr8p-62x4)",
+      "url": "https://osv.dev/vulnerability/GHSA-8hxf-qr8p-62x4"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Path Traversal in Yarn (GHSA-8mfc-v7wv-p62g)",
+      "url": "https://osv.dev/vulnerability/GHSA-8mfc-v7wv-p62g"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "npm CLI exposing sensitive information through logs (GHSA-93f3-23rq-pjfp)",
+      "url": "https://osv.dev/vulnerability/GHSA-93f3-23rq-pjfp"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "zip Incorrectly Canonicalizes Paths during Archive Extraction Leading to Arbitrary File Write (GHSA-94vh-gphv-8pm8)",
+      "url": "https://osv.dev/vulnerability/GHSA-94vh-gphv-8pm8"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Code injection in npm git (GHSA-9gqr-xp86-f87h)",
+      "url": "https://osv.dev/vulnerability/GHSA-9gqr-xp86-f87h"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "zip: legacy Shrink/Reduce/Implode decoder: denial of service from attacker-controlled ZIP64 uncompressed size (GHSA-9hj8-73fh-9963)",
+      "url": "https://osv.dev/vulnerability/GHSA-9hj8-73fh-9963"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Packing does not respect root-level ignore files in workspaces (GHSA-hj9c-8jmm-8c52)",
+      "url": "https://osv.dev/vulnerability/GHSA-hj9c-8jmm-8c52"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "zip: Arbitrary file write outside the extraction directory, because ZipArchive::extract validates symlink targets lexically.  (GHSA-hjqx-j4rw-g7xv)",
+      "url": "https://osv.dev/vulnerability/GHSA-hjqx-j4rw-g7xv"
+    }
+  ],
+  "verdict": "SUSPICIOUS",
+  "evidence_hash": "4543381e43ccffd15040b5ac42cbbb144e5a3b8127b6310621fe46a2f4075a4c",
+  "signature": null
+}
