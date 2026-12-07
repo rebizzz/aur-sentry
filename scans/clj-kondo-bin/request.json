@@ -1,0 +1,8 @@
+{
+  "package": "clj-kondo-bin",
+  "aur_commit": "3ec5c7c3b513af3fbb1eddb71d7709cb061becc7",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-12-07T15:56:51Z"
+}
