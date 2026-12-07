@@ -1,0 +1,8 @@
+{
+  "package": "aws-iam-authenticator",
+  "aur_commit": "a89970cb8d41e16d3162c0a6c82a1029757f2e13",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-12-07T15:55:56Z"
+}
