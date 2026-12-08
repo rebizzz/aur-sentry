@@ -1,0 +1,8 @@
+{
+  "package": "beeper-nightly-bin",
+  "aur_commit": "adf90ca3aeafaebcc227910d00a619e2a2e31f74",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-12-08T18:56:55Z"
+}
