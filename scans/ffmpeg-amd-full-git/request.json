@@ -1,0 +1,8 @@
+{
+  "package": "ffmpeg-amd-full-git",
+  "aur_commit": "89a161b2e210af3a9dba428c9f11dfa98398fd9e",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-12-08T05:22:53Z"
+}
