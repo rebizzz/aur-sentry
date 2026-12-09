@@ -1,0 +1,8 @@
+{
+  "package": "dependency-check-cli",
+  "aur_commit": "9034d0d0c74d2766f8f3d7a8f3c22be87f1a01b5",
+  "reasons": [
+    "NEW"
+  ],
+  "requested_at": "2026-12-09T05:07:14Z"
+}
