@@ -1,0 +1,25 @@
+pkgbase = claude-code
+	pkgdesc = An agentic coding tool that lives in your terminal
+	pkgver = 2.1.341
+	pkgrel = 1
+	url = https://github.com/anthropics/claude-code
+	arch = x86_64
+	arch = aarch64
+	license = LicenseRef-claude-code
+	depends = bash
+	optdepends = git: allow Claude to use git
+	optdepends = github-cli: interact with GitHub
+	optdepends = glab: interact with GitLab
+	optdepends = ripgrep: enhanced file search
+	optdepends = tmux: agent team split panes
+	optdepends = bubblewrap: sandboxing
+	optdepends = socat: sandboxing
+	options = !strip
+	source = cc-legal::https://code.claude.com/docs/en/legal-and-compliance.md
+	sha256sums = SKIP
+	source_x86_64 = claude-2.1.341-x86_64::https://downloads.claude.ai/claude-code-releases/2.1.341/linux-x64/claude
+	sha256sums_x86_64 = 7ed575937424744e244f16560d71438c1f4e77f3d1487b24d153d2750eb4baaa
+	source_aarch64 = claude-2.1.341-aarch64::https://downloads.claude.ai/claude-code-releases/2.1.341/linux-arm64/claude
+	sha256sums_aarch64 = b406fb810df10643416b6699bcab0c64a4bb6c7a766b5c09a591ae0f7d3f6b91
+
+pkgname = claude-code
