@@ -1,0 +1,25 @@
+pkgbase = discord-canary
+	pkgdesc = All-in-one voice and text chat for gamers - alpha build
+	pkgver = 1.0.2564
+	pkgrel = 1
+	url = https://discord.com
+	arch = x86_64
+	license = custom
+	optdepends = libpulse: PulseAudio support
+	optdepends = libappindicator-gtk3: Systray indicator support
+	optdepends = xdg-utils: For opening URLs and files
+	options = !debug
+	options = !strip
+	source = https://dl-canary.discordapp.net/apps/linux/1.0.2564/discord-canary-1.0.2564.tar.gz
+	source = LICENSE-1.0.2564.html::https://discordapp.com/terms
+	source = OSS-LICENSES-1.0.2564.html::https://discordapp.com/licenses
+	sha512sums = 3b1fefcedd18c9ace433014bf5b507ab926f69ff97951a9cf821c584ddf6e59dd53992249e132c31f7d8b5cceb2814598d76ed6cdd247c40b2d0f44b12a6c9ea
+	sha512sums = SKIP
+	sha512sums = SKIP
+
+pkgname = discord-canary
+	depends = libnotify
+	depends = libxss
+	depends = nspr
+	depends = nss
+	depends = gtk3
