@@ -1,0 +1,455 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "colortxt-bin",
+    "version": "3.8.18-1",
+    "arch": "x86_64"
+  },
+  "source": {
+    "aur_commit": "2a3bcba7cf72df6247165c2a1abdc372ec3b0211",
+    "pkgbuild_sha256": "6b70e4d036ccd5814317e9257ec3e22323c665437c3d0a3ccdf573938fba135b",
+    "install_sha256": null
+  },
+  "analyzed_at": "2026-12-11T06:14:51.689930872+00:00",
+  "scanner_version": "aur-sentry/0.2.0",
+  "static_findings": [
+    {
+      "behavior": "OBFUSCATION",
+      "file": "PKGBUILD",
+      "line": 1,
+      "severity": "HIGH",
+      "description": "Multiple short variable definitions (3 found) - possible command splicing obfuscation"
+    },
+    {
+      "behavior": "NETWORK_ACCESS",
+      "file": "dynamic-sandbox",
+      "line": 0,
+      "severity": "HIGH",
+      "description": "connected to network destination(s) not declared in PKGBUILD source=() during build"
+    }
+  ],
+  "dynamic_evidence": {
+    "collected": true,
+    "processes": [
+      {
+        "command": "bash -c \\n    exec 2>&1\\n    for fd in /pr\"... aur-sentry-traced env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "env -C /home/builder/build HOME=/home/builder USER=builder LOGNAME=builder GITHUB_TOKEN=CANARY_ghp_00000000\"... AWS_SECRET_ACCESS_KEY=CANARY_FAK\"... makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "makepkg --noconfirm --nobuild --nodeps --skippgpcheck",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%s",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext %s signal caught. Exiting...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sort -u",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "wc -l",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "grep -E ^[[:space:",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Making package: %s",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "date +%c",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping dependency checks.",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext WARNING:",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mkdir -p /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod a-s /home/builder/build/src",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Retrieving sources...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Downloading %s...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o LICENSE-3.8.18.part https://raw.githubusercontent.co\"...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/LICENSE-3.8.\"... /home/builder/build/LICENSE-3.8.\"...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Found %s",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/usr/bin/curl -qgb \\\"\\ -fLC - --retry 3 --retry-delay 3 -o colortxt-3.8.18-x86_64.AppImage.\"... https://github.com/ssnangua/Colo\"...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "mv -f /home/builder/build/colortxt-3.8\"... /home/builder/build/colortxt-3.8\"...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Skipping verification of source \"...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Validating %s files with %s...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/LICENSE-3.8.\"...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Passed",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/colortxt.js",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/colortxt.sh",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sha256sum /home/builder/build/colortxt-3.8\"...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Extracting sources...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/LICENSE-\"...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/LICENSE-3.8.\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- LICENSE-3.8.18",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf LICENSE-3.8.18 -q *",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -f /home/builder/build/src/colortxt\"...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/colortxt.js /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- colortxt.js",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf colortxt.js -q *",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/colortxt.sh /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- colortxt.sh",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf colortxt.sh -q *",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "ln -s /home/builder/build/colortxt-3.8\"... /home/builder/build/src/",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "file -S -bizL -- colortxt-3.8.18-x86_64.AppImage",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "bsdtar -tf colortxt-3.8.18-x86_64.AppImage -q *",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Starting %s()...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "rm -rf /home/builder/build/src/squashfs\"...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "chmod +x /home/builder/build/src/colortxt\"...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "/home/builder/build/src/colortxt\"... --appimage-extract",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "find /home/builder/build/src -type f -name resources.pak ! -path */node_modules/* -printf %h\\\\n",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "sed -i s/AppRun --no-sandbox/colortxt/g /home/builder/build/src/squashfs\"...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "find /home/builder/build/src/squashfs\"... -mindepth 1 -type d ( -name *darwin* -o -name *android* -o -name *bsd* -o -name *musl* -o -name *loong* -o -name *riscv* -o -name win32* -o -name *ia32* -o -name ...",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "find /home/builder/build/src/squashfs\"... -mindepth 1 -type f ( -name *darwin*.node -o -name *android*.node -o -name win32*.node -o -name *ia32*.node -o -name *arm*.node ) -prune -exec rm -rf {} +",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "find /home/builder/build/src/squashfs\"... -type d -perm 700 -exec chmod 755 {} +",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "command": "gettext Sources are ready.",
+        "parent": null,
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      }
+    ],
+    "network": [
+      {
+        "destination": "169.254.1.1",
+        "port": 53,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "185.199.111.133",
+        "port": 443,
+        "protocol": "declared-source",
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "140.82.114.4",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      },
+      {
+        "destination": "185.199.108.133",
+        "port": 443,
+        "protocol": "undeclared",
+        "timestamp": "2026-12-11T06:14:51.679329385+00:00",
+        "phase": "build"
+      }
+    ],
+    "filesystem": []
+  },
+  "package_analysis": {
+    "available": false,
+    "file_count": 0,
+    "elf_object_count": 0,
+    "elf_objects": [],
+    "setuid_files": 0,
+    "world_writable_files": 0
+  },
+  "reproducibility": "UNSUPPORTED",
+  "external_intelligence": [
+    {
+      "source": "osv.dev",
+      "summary": "Electron: SameSite cookie restrictions are not applied to windows opened from links (GHSA-2p8c-gr87-2676)",
+      "url": "https://osv.dev/vulnerability/GHSA-2p8c-gr87-2676"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Unpreventable top-level navigation (GHSA-2q4g-w47c-4674)",
+      "url": "https://osv.dev/vulnerability/GHSA-2q4g-w47c-4674"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Electron: Out-of-bounds read in second-instance IPC on macOS and Linux (GHSA-3c8v-cfp5-9885)",
+      "url": "https://osv.dev/vulnerability/GHSA-3c8v-cfp5-9885"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Renderers can obtain access to random bluetooth device without permission in Electron (GHSA-3p22-ghq8-v749)",
+      "url": "https://osv.dev/vulnerability/GHSA-3p22-ghq8-v749"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Electron: Frame subscription trusts GPU-supplied frame geometry (GHSA-3qxv-5xgr-q7w9)",
+      "url": "https://osv.dev/vulnerability/GHSA-3qxv-5xgr-q7w9"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Electron: DevTools JavaScript Injection via Unsanitized Dock State Parameter (GHSA-4f78-qhmw-8j8m)",
+      "url": "https://osv.dev/vulnerability/GHSA-4f78-qhmw-8j8m"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Electron: HTTP Response Header Injection in custom protocol handlers and webRequest (GHSA-4p4r-m79c-wq3v)",
+      "url": "https://osv.dev/vulnerability/GHSA-4p4r-m79c-wq3v"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Chromium Remote Code Execution in electron (GHSA-4w88-rjj3-x7wp)",
+      "url": "https://osv.dev/vulnerability/GHSA-4w88-rjj3-x7wp"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Electron: Use-after-free in offscreen child window paint callback (GHSA-532v-xpq5-8h95)",
+      "url": "https://osv.dev/vulnerability/GHSA-532v-xpq5-8h95"
+    },
+    {
+      "source": "osv.dev",
+      "summary": "Context isolation bypass in Electron (GHSA-56pc-6jqp-xqj8)",
+      "url": "https://osv.dev/vulnerability/GHSA-56pc-6jqp-xqj8"
+    }
+  ],
+  "verdict": "SUSPICIOUS",
+  "evidence_hash": "f21271ae125b1cbe45087b8dc21bf38378aa72fe3591d54f69bee13918ef2fb0",
+  "signature": null
+}
